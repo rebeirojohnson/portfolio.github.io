@@ -10,6 +10,7 @@
 \usepackage{titlesec}
 \usepackage{tabularx}
 \usepackage{array}
+\usepackage{graphicx}
 
 \definecolor{sectionblue}{HTML}{1F5F8B}
 
@@ -52,28 +53,47 @@
     \end{tabularx}
 }
 
-\begin{document}
+\providecommand{\ResumeTargetTitle}{Python Developer}
 
-\begin{tabularx}{\textwidth}{@{}X r@{}}
-    {\Huge \textbf{JOHNSON REBEIRO}} &
-    \begin{tabular}{@{}r@{}}
+\newcommand{\ResumeIdentityBlock}{%
+    \begin{tabular}[c]{@{}l@{}}
+        {\Huge \textbf{JOHNSON REBEIRO}} \\
+        {\large\bfseries\color{sectionblue}\ResumeTargetTitle}
+    \end{tabular}}
+
+\newcommand{\ResumeContactBlock}{%
+    \begin{tabular}[c]{@{}r@{}}
         \href{mailto:rebeirojohnson2001@gmail.com}{rebeirojohnson2001@gmail.com} \\
         \ResumePhone \\
         \ResumeLocation \\
         \href{https://portfolio-github-io.rebeirojohnson2001.workers.dev/}{\underline{Portfolio}} \\
         \href{https://linkedin.com/in/johnsonrebeiro}{linkedin.com/in/johnsonrebeiro} \\
         \href{https://github.com/rebeirojohnson}{github.com/rebeirojohnson}
-    \end{tabular}
-\end{tabularx}
+    \end{tabular}}
+
+\begin{document}
+
+\ifdefined\ResumePhotoPath
+    \begin{tabularx}{\textwidth}{@{}X r l@{}}
+        \ResumeIdentityBlock &
+        \ResumeContactBlock &
+        \hspace{10pt}\fcolorbox{sectionblue}{white}{\includegraphics[height=2.35cm]{\ResumePhotoPath}}
+    \end{tabularx}
+\else
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \ResumeIdentityBlock &
+        \ResumeContactBlock
+    \end{tabularx}
+\fi
 
 \vspace{10pt}
 
-Backend Software Engineer with 3+ years of experience building scalable APIs, real-time systems, and data-driven platforms. Specialized in Python, distributed systems, and high-performance backend architecture, using Python, Django, PostgreSQL, Redis, Kafka, Docker, and AWS.
+\ResumeTargetTitle{} with 3+ years of experience building scalable APIs, real-time systems, and data-driven platforms. Specialized in Python, distributed systems, and high-performance backend architecture, using Python, Django, PostgreSQL, Redis, Kafka, Docker, and AWS.
 
 \section{\Large{Professional Experience}}
 
 \resumeSubheading
-{Software Developer Engineer (SDE)}{March 2023 - Present}
+{\ResumeTargetTitle}{March 2023 - Present}
 {Learn Basics (Lighting Bees Private Limited)}{}
 {\small Software Developer Intern Aug 2022 -- Mar 2023}
 
