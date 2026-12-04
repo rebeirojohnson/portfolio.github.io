@@ -4,15 +4,8 @@ param()
 $ErrorActionPreference = 'Stop'
 $resumeDirectory = $PSScriptRoot
 $resumeSources = @(
-    'resume_johnson.tex',
     'resume_johnson_photo.tex',
-    'resume_johnson_dubai.tex',
-    '15_oct/bangalore/resume_johnson_python_15_oct.tex',
-    '15_oct/bangalore/resume_johnson_sde_15_oct.tex',
-    '15_oct/bangalore/resume_johnson_backend_15_oct.tex',
-    '15_oct/dubai/resume_johnson_python_15_oct.tex',
-    '15_oct/dubai/resume_johnson_sde_15_oct.tex',
-    '15_oct/dubai/resume_johnson_backend_15_oct.tex'
+    'resume_johnson_dubai.tex'
 )
 
 if (-not (Get-Command latexmk -ErrorAction SilentlyContinue)) {

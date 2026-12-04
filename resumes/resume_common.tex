@@ -1,6 +1,6 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[12pt,a4paper]{article}
 
-\usepackage[left=0.5cm,right=0.5cm,top=0.25in,bottom=0.25in]{geometry}
+\usepackage[left=1.4cm,right=1.4cm,top=1.2cm,bottom=1.2cm]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
@@ -11,8 +11,11 @@
 \usepackage{tabularx}
 \usepackage{array}
 \usepackage{graphicx}
+\usepackage{microtype}
 
 \definecolor{sectionblue}{HTML}{1F5F8B}
+\definecolor{rulegray}{HTML}{C8D3DC}
+\definecolor{contactgray}{HTML}{43525C}
 
 \hypersetup{
     colorlinks=true,
@@ -24,24 +27,26 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlength{\tabcolsep}{0pt}
-\renewcommand{\baselinestretch}{0.96}
+\setlength{\fboxsep}{1.5pt}
+\setlength{\fboxrule}{0.6pt}
+\renewcommand{\baselinestretch}{1.04}
 
 \titleformat{\section}
   {\large\bfseries\color{sectionblue}}
-  {}{0pt}{}[\vspace{-4pt}]
-\titlespacing*{\section}{0pt}{8pt}{4pt}
+  {}{0pt}{}[\vspace{2pt}{\color{rulegray}\titlerule}]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
 
 \setlist[itemize]{
     leftmargin=18pt,
-    itemsep=2pt,
-    topsep=2pt,
+    itemsep=4pt,
+    topsep=4pt,
     parsep=0pt,
     partopsep=0pt
 }
 \setlist[enumerate]{
     leftmargin=18pt,
-    itemsep=2pt,
-    topsep=2pt,
+    itemsep=4pt,
+    topsep=4pt,
     parsep=0pt,
     partopsep=0pt
 }
@@ -56,41 +61,42 @@
 \providecommand{\ResumeTargetTitle}{Python Developer}
 
 \newcommand{\ResumeIdentityBlock}{%
-    \begin{tabular}[c]{@{}l@{}}
-        {\Huge \textbf{JOHNSON REBEIRO}} \\
-        {\large\bfseries\color{sectionblue}\ResumeTargetTitle}
-    \end{tabular}}
+    {\fontsize{26}{30}\selectfont\textbf{JOHNSON REBEIRO}}\\[4pt]
+    {\large\bfseries\color{sectionblue}\ResumeTargetTitle}}
 
 \newcommand{\ResumeContactBlock}{%
-    \begin{tabular}[c]{@{}r@{}}
-        \href{mailto:rebeirojohnson2001@gmail.com}{rebeirojohnson2001@gmail.com} \\
-        \ResumePhone \\
-        \ResumeLocation \\
-        \href{https://portfolio-github-io.rebeirojohnson2001.workers.dev/}{\underline{Portfolio}} \\
-        \href{https://linkedin.com/in/johnsonrebeiro}{linkedin.com/in/johnsonrebeiro} \\
-        \href{https://github.com/rebeirojohnson}{github.com/rebeirojohnson}
-    \end{tabular}}
+    \small\color{contactgray}%
+    \href{mailto:rebeirojohnson2001@gmail.com}{rebeirojohnson2001@gmail.com}
+    \enspace\textcolor{rulegray}{|}\enspace \ResumePhone
+    \enspace\textcolor{rulegray}{|}\enspace \ResumeLocation\\[5pt]
+    \href{https://portfolio-github-io.rebeirojohnson2001.workers.dev/}{Portfolio}
+    \enspace\textcolor{rulegray}{|}\enspace
+    \href{https://linkedin.com/in/johnsonrebeiro}{LinkedIn}
+    \enspace\textcolor{rulegray}{|}\enspace
+    \href{https://github.com/rebeirojohnson}{GitHub}}
 
 \begin{document}
 
 \ifdefined\ResumePhotoPath
-    \begin{tabularx}{\textwidth}{@{}X r l@{}}
-        \ResumeIdentityBlock &
-        \ResumeContactBlock &
-        \hspace{10pt}\fcolorbox{sectionblue}{white}{\includegraphics[height=2.35cm]{\ResumePhotoPath}}
-    \end{tabularx}
-\else
-    \begin{tabularx}{\textwidth}{@{}X r@{}}
-        \ResumeIdentityBlock &
+    \begin{minipage}[c]{0.78\textwidth}
+        \ResumeIdentityBlock\\[9pt]
         \ResumeContactBlock
-    \end{tabularx}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.17\textwidth}
+        \raggedleft
+        \fcolorbox{sectionblue}{white}{\includegraphics[height=3.25cm]{\ResumePhotoPath}}
+    \end{minipage}
+\else
+    \ResumeIdentityBlock\\[9pt]
+    \ResumeContactBlock
 \fi
 
-\vspace{10pt}
+\par\vspace{10pt}{\color{sectionblue}\hrule height 0.8pt}\vspace{2pt}
 
+\section{Professional Summary}
 \ResumeTargetTitle{} with 3+ years of experience building scalable APIs, real-time systems, and data-driven platforms. Specialized in Python, distributed systems, and high-performance backend architecture, using Python, Django, PostgreSQL, Redis, Kafka, Docker, and AWS.
 
-\section{\Large{Professional Experience}}
+\section{Professional Experience}
 
 \resumeSubheading
 {\ResumeTargetTitle}{March 2023 - Present}
@@ -108,7 +114,8 @@
     \item Developed \textbf{event-driven backend integrations} to synchronize Overleaf, SharePoint, Excel, and LMS data into a centralized \textbf{PostgreSQL database}.
 \end{itemize}
 
-\section{\Large{Projects}}
+\newpage
+\section{Projects}
 
 \begin{enumerate}
     \item \textbf{\href{https://greedandfear.in/}{\underline{Greed \& Fear}} -- Internal Stock Market Intelligence Tool}
@@ -120,7 +127,7 @@
     \end{itemize}
 \end{enumerate}
 
-\section{\Large{Skills}}
+\section{Skills}
 
 \begin{itemize}
     \item \textbf{Languages:} Python, LaTeX.
@@ -131,10 +138,10 @@
     \item \textbf{Tools:} Git, GitHub, GraphQL, PgAdmin4
 \end{itemize}
 
-\section{\Large{Education}}
+\section{Education}
 
-\begin{tabularx}{\textwidth}{@{}X r@{}}
-    \textbf{Bachelor of Engineering (Electronics \& Communication Engineering)} & 2019 -- 2023 | CGPA: 7.61/10 \\
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r@{}}
+    \textbf{Bachelor of Engineering (Electronics \& Communication Engineering)} & \quad 2019 -- 2023 | CGPA: 7.61/10 \\
     Yenepoya Institute of Technology, Mangalore, India & \\
 \end{tabularx}
 
