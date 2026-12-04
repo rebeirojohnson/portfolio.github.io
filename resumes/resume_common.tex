@@ -1,6 +1,6 @@
 \documentclass[12pt,a4paper]{article}
 
-\usepackage[left=1.4cm,right=1.4cm,top=1.2cm,bottom=1.2cm]{geometry}
+\usepackage[margin=1cm]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
@@ -29,10 +29,10 @@
 \setlength{\tabcolsep}{0pt}
 \setlength{\fboxsep}{1.5pt}
 \setlength{\fboxrule}{0.6pt}
-\renewcommand{\baselinestretch}{1.04}
+\renewcommand{\baselinestretch}{1.0}
 
 \titleformat{\section}
-  {\large\bfseries\color{sectionblue}}
+  {\fontsize{16}{19}\selectfont\bfseries\color{sectionblue}}
   {}{0pt}{}[\vspace{2pt}{\color{rulegray}\titlerule}]
 \titlespacing*{\section}{0pt}{12pt}{6pt}
 
@@ -61,11 +61,11 @@
 \providecommand{\ResumeTargetTitle}{Python Developer}
 
 \newcommand{\ResumeIdentityBlock}{%
-    {\fontsize{26}{30}\selectfont\textbf{JOHNSON REBEIRO}}\\[4pt]
-    {\large\bfseries\color{sectionblue}\ResumeTargetTitle}}
+    {\fontsize{24}{28}\selectfont\textbf{JOHNSON REBEIRO}}\\[4pt]
+    {\fontsize{16}{19}\selectfont\bfseries\color{sectionblue}\ResumeTargetTitle}}
 
 \newcommand{\ResumeContactBlock}{%
-    \small\color{contactgray}%
+    \fontsize{12}{14}\selectfont\color{contactgray}%
     \href{mailto:rebeirojohnson2001@gmail.com}{rebeirojohnson2001@gmail.com}
     \enspace\textcolor{rulegray}{|}\enspace \ResumePhone
     \enspace\textcolor{rulegray}{|}\enspace \ResumeLocation\\[5pt]
@@ -76,6 +76,7 @@
     \href{https://github.com/rebeirojohnson}{GitHub}}
 
 \begin{document}
+\fontsize{14}{17}\selectfont
 
 \ifdefined\ResumePhotoPath
     \begin{minipage}[c]{0.78\textwidth}
@@ -94,7 +95,16 @@
 \par\vspace{10pt}{\color{sectionblue}\hrule height 0.8pt}\vspace{2pt}
 
 \section{Professional Summary}
-\ResumeTargetTitle{} with 3+ years of experience building scalable APIs, real-time systems, and data-driven platforms. Specialized in Python, distributed systems, and high-performance backend architecture, using Python, Django, PostgreSQL, Redis, Kafka, Docker, and AWS.
+\ResumeTargetTitle{} with 3+ years of hands-on experience turning operational needs into reliable backend systems. Experienced in scalable APIs, background processing, database performance, real-time workflows, and production operations across education and market-intelligence products.
+
+\section{Skills}
+{\fontsize{13}{16}\selectfont
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+    \textbf{Languages:} Python, LaTeX & \textbf{Frameworks:} Django, FastAPI \\[3pt]
+    \textbf{Databases:} PostgreSQL, Redis, MySQL & \textbf{Cloud \& DevOps:} Docker, AWS S3, CI/CD \\[3pt]
+    \textbf{Messaging:} Kafka, WebSockets & \textbf{Tools:} Git, GitHub, GraphQL, PgAdmin4
+\end{tabularx}
+}
 
 \section{Professional Experience}
 
@@ -104,14 +114,13 @@
 {\small Software Developer Intern Aug 2022 -- Mar 2023}
 
 \begin{itemize}
-    \item Led a \textbf{six-developer engineering team} to deliver a distributed examination platform and real-time collaborative CMS supporting \textbf{10+ concurrent users}. Built a \textbf{Redis-backed job queue} across 5+ servers and multiple cloud providers, processing \textbf{10,000+ images daily}; trusted by \textbf{15+ schools}.
-    \item Designed a smart print and scan platform handling \textbf{1,000+ print jobs daily} across \textbf{8 printers}, using custom scheduling to eliminate manual routing and events from \textbf{4 serial-connected scanners} to automate document tracking.
-    \item Maintained \textbf{sub-minute lag} for PostgreSQL replication, strengthening database availability. Implemented \textbf{MinIO replication} with disaster-recovery procedures to improve data durability and recovery readiness.
-    \item Built an \textbf{adaptive worksheet recommendation engine} supporting a \textbf{5,000-student program}. A tested \textbf{1,000-answer-sheet batch} completed analysis within \textbf{2 hours} and generated and printed personalized remedial worksheets within one additional hour, reducing end-to-end turnaround from one working day to \textbf{3 hours}.
-    \item Optimized \textbf{PostgreSQL queries} through query rewrites, indexing, caching, and execution-plan analysis, reducing \textbf{API response time by 50\%} across critical workflows.
-    \item Owned \textbf{production infrastructure}, including server maintenance, workload distribution, scaling, monitoring, alerting, and \textbf{Docker-based CI/CD}, enabling one team production deployment per workday in \textbf{under 15 minutes}.
-    \item Built an \textbf{automated LaTeX document pipeline}, replacing manual PowerPoint/Word workflows and improving PDF generation performance by \textbf{10\(\times\)} with scalable distribution through \textbf{Amazon S3}.
-    \item Developed \textbf{event-driven backend integrations} to synchronize Overleaf, SharePoint, Excel, and LMS data into a centralized \textbf{PostgreSQL database}.
+    \item Led a \textbf{six-developer team} in building a distributed examination platform used by \textbf{15+ schools}. Designed a Redis-backed queue across 5+ servers that processes \textbf{10,000+ images daily} and supports real-time CMS collaboration for \textbf{10+ concurrent users}.
+    \item Kept PostgreSQL replication lag below one minute and set up MinIO replication with practical disaster-recovery procedures, improving data availability and recovery readiness.
+    \item Built an adaptive worksheet workflow for a \textbf{5,000-student program}. In a test of \textbf{1,000 answer sheets}, analysis finished within \textbf{2 hours} and personalized remedial worksheets were generated and printed within \textbf{3 hours end to end}.
+    \item Reduced API response times by \textbf{50\%} across critical workflows by rewriting slow PostgreSQL queries, adding indexes, introducing caching, and reviewing execution plans.
+    \item Managed production infrastructure end to end, including servers, workload distribution, scaling, monitoring, alerts, and Docker-based CI/CD, enabling reliable daily deployments in \textbf{under 15 minutes}.
+    \item Replaced manual PowerPoint and Word workflows with an automated LaTeX pipeline, making PDF generation \textbf{10\(\times\) faster} and distributing output through Amazon S3.
+    \item Built event-driven integrations that bring Overleaf, SharePoint, Excel, and LMS data into a central PostgreSQL database.
 \end{itemize}
 
 \newpage
@@ -127,21 +136,11 @@
     \end{itemize}
 \end{enumerate}
 
-\section{Skills}
-
-\begin{itemize}
-    \item \textbf{Languages:} Python, LaTeX.
-    \item \textbf{Frameworks:} Django, FastAPI
-    \item \textbf{Databases:} PostgreSQL, Redis, MySQL
-    \item \textbf{Cloud \& DevOps:} Docker, AWS (EC2, S3), CI/CD, MinIO
-    \item \textbf{Messaging:} Kafka, WebSockets
-    \item \textbf{Tools:} Git, GitHub, GraphQL, PgAdmin4
-\end{itemize}
 
 \section{Education}
 
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r@{}}
-    \textbf{Bachelor of Engineering (Electronics \& Communication Engineering)} & \quad 2019 -- 2023 | CGPA: 7.61/10 \\
+    \textbf{Bachelor of Engineering (Electronics \& Communication)} & \quad 2019 -- 2023 | CGPA: 7.61/10 \\
     Yenepoya Institute of Technology, Mangalore, India & \\
 \end{tabularx}
 
