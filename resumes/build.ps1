@@ -3,9 +3,16 @@ param()
 
 $ErrorActionPreference = 'Stop'
 $resumeDirectory = $PSScriptRoot
+$buildDate = Get-Date
+$datedOutputDirectory = Join-Path $resumeDirectory (Join-Path 'builds' $buildDate.ToString('yyyy-MM-dd'))
+$datedFileSuffix = $buildDate.ToString('dd_MMMM')
 $resumeSources = @(
-    'resume_johnson_photo.tex',
-    'resume_johnson_dubai.tex'
+    'resume_johnson_dubai_python.tex',
+    'resume_johnson_dubai_backend.tex',
+    'resume_johnson_dubai_devops.tex',
+    'resume_johnson_dubai_forward_deployed.tex',
+    'resume_johnson_dubai_cloud.tex',
+    'resume_johnson_dubai_full_stack.tex'
 )
 
 if (-not (Get-Command latexmk -ErrorAction SilentlyContinue)) {
@@ -19,6 +26,16 @@ try {
         if ($LASTEXITCODE -ne 0) {
             throw "Failed to compile $source. Supporting files were kept for troubleshooting."
         }
+    }
+
+    New-Item -ItemType Directory -Path $datedOutputDirectory -Force | Out-Null
+
+    foreach ($source in $resumeSources) {
+        $pdfName = [System.IO.Path]::ChangeExtension($source, '.pdf')
+        $datedPdfName = '{0}_{1}.pdf' -f [System.IO.Path]::GetFileNameWithoutExtension($source), $datedFileSuffix
+        Copy-Item -LiteralPath (Join-Path $resumeDirectory $pdfName) `
+            -Destination (Join-Path $datedOutputDirectory $datedPdfName) `
+            -Force
     }
 
     foreach ($source in $resumeSources) {
@@ -46,7 +63,7 @@ try {
     Get-ChildItem -LiteralPath $resumeDirectory -Filter 'resume_common.pdf' -File -Recurse |
         Remove-Item -Force
 
-    Write-Output "Built $($resumeSources.Count) resumes and removed LaTeX supporting files."
+    Write-Output "Built $($resumeSources.Count) resumes, copied dated PDFs to '$datedOutputDirectory', and removed LaTeX supporting files."
 }
 finally {
     Pop-Location

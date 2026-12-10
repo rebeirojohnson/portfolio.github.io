@@ -1,0 +1,33 @@
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Python Developer}
+\def\ResumeProfessionalSummary{Python Developer and early engineering hire with 3+ years of experience building and operating Django and FastAPI services. Progressed from intern to full-time engineer while taking end-to-end ownership of backend systems, document automation, distributed workers, and production support.}
+\def\ResumeSkills{%
+    \textbf{Python:} Python, pip, virtualenv \\[2pt]
+    \textbf{Frameworks:} Django, FastAPI \\[2pt]
+    \textbf{Data \& Workers:} PostgreSQL, Redis, worker queues \\[2pt]
+    \textbf{APIs:} REST, GraphQL, OAuth 2.0, JWT \\[2pt]
+    \textbf{Quality:} Black, isort, mypy \\[2pt]
+    \textbf{Automation:} n8n, Git, LaTeX
+}
+\def\ResumeExperienceItems{%
+    \item Joined as one of the company's earliest engineering hires, progressed from intern to full-time engineer, and led a \textbf{six-developer team} building a distributed examination platform used by \textbf{15+ schools}.
+    \item Built an \textbf{11-stage document-processing workflow} that turns an uploaded PDF into analysis and remedial material; distributed its PostgreSQL-backed queue across \textbf{5+ servers} processing \textbf{2,000+ jobs daily}.
+    \item Reduced API response times by \textbf{50\%} by rewriting slow PostgreSQL queries, adding indexes, introducing caching, and reviewing execution plans.
+    \item Built an adaptive worksheet workflow for a \textbf{5,000-student program}; \textbf{1,000 answer sheets} were analyzed within \textbf{2 hours}, and remedial worksheets were produced within \textbf{3 hours end to end}.
+    \item Replaced manual PowerPoint and Word workflows with a distributed Python, LaTeX, and Amazon S3 pipeline, making PDF generation \textbf{10\(\times\) faster}.
+    \item Built OpenCV-based barcode detection that identifies document and student data for approximately \textbf{90\% of processed sheets}, enabling uniquely barcoded personalized worksheets.
+    \item Built and published an internal Python utility package through PyPI and applied Black, isort, and mypy to keep shared services maintainable.
+}
+\def\ResumeTechnicalHighlights{%
+    \item Designed \textbf{REST and GraphQL APIs} with authentication, caching, and rate limiting; implemented Microsoft OAuth 2.0 and load-tested services for \textbf{50--100 concurrent users}.
+    \item Developed a reusable \textbf{Python package}, published it through PyPI, and supported adoption across multiple services by a \textbf{six-developer team}.
+    \item Architected and implemented an end-to-end \textbf{job management system} handling \textbf{2,000+ jobs daily}, with automatic retries, dead-letter queues, idempotency, stage checkpoints, and Redis caching.
+    \item Integrated \textbf{WhatsApp, Telegram, and Discord} for internal users to submit PDFs and trigger user-aware processing without manual intervention.
+    \item Built \textbf{OpenCV barcode detection} that identifies approximately \textbf{90\% of processed sheets} and automates result processing, status tracking, and audit records.
+    \item Built validated, scheduled scraping pipelines that keep \textbf{CBSE school and book metadata} current for downstream retrieval systems.
+    \item Maintained 6--10 n8n workflows for two years, saving approximately \textbf{5--15 staff-hours per week} across courier tracking and Microsoft 365 data synchronization.
+    \item Used \textbf{Prometheus, Grafana, Sentry, health checks, and automated recovery} to detect failures early and reduce recurring production incidents.
+}
+\def\ResumePhotoPath{../img/header/resume_photo.jpg}
+\input{resume_common.tex}
