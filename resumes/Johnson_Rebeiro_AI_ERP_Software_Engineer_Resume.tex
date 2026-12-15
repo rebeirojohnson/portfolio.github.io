@@ -1,0 +1,40 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{AI ERP Software Engineer | Python, SQL \& React}
+\def\ResumeProfessionalSummary{Python Full Stack Engineer with nearly four years of full-time experience building and maintaining custom internal CRM/ERP workflows, production APIs, relational data models, operational screens, and reports. Delivers business processes from requirements and schema design through Python services, React interfaces, integrations, testing, deployment, and support. Also builds production LLM workflows with structured validation, retry handling, and operational exception management. Based in the UAE and immediately available.}
+\def\ResumeSkills{%
+    \textbf{ERP \& Business Systems:} Customer/student records, orders/logistics, reports/documents, workflow/task management \\[1pt]
+    \textbf{Backend \& Data:} Python, Django, Django REST Framework, FastAPI, PostgreSQL, advanced SQL, data modeling, Redis \\[1pt]
+    \textbf{Interfaces \& APIs:} React, Next.js, TypeScript, REST, GraphQL, Hasura, OAuth 2.0, JWT \\[1pt]
+    \textbf{AI, Quality \& Delivery:} Vertex AI, Gemini, pytest, Vitest, Playwright, Cypress, Git, Docker, GitHub Actions
+}
+\def\ResumeExperienceItems{%
+    \item Gathered requirements across operational teams, translated business processes into technical designs, and planned systems used by \textbf{15+ schools}.
+    \item Built Python APIs and React/Next.js interfaces for custom internal CRM/ERP modules covering student/customer records, orders/logistics, reports/documents, and workflow/task status.
+    \item Owned Django, Django REST Framework, and FastAPI services from relational schema and API design through authentication, integration, testing, deployment, and production support.
+    \item Built operational forms, tables, dashboards, charts, document workflows, configurable templates, and long-running job-status interfaces for internal users.
+    \item Improved critical API response times by \textbf{50\%} through PostgreSQL query rewrites, targeted indexes, execution-plan analysis, connection pooling, and Redis caching.
+    \item Built authenticated and rate-limited REST and GraphQL workflows; integrated Microsoft 365, messaging, courier, and object-storage services through Python APIs.
+    \item Maintained n8n and courier automations supporting \textbf{50+ daily shipments} and eliminating approximately \textbf{10 staff-hours of manual work daily}.
+    \item Delivered production LLM workflows for a \textbf{5,000-student program} using Vertex AI and Gemini with structured response validation, bounded processing, retry/backoff, fallback, and exception handling.
+    \item Co-developed a reusable Python package adopted across \textbf{10+ repositories by 6+ teams} for database pooling, file handling, and object-storage integrations.
+    \item Coordinated delivery across frontend, backend, and database engineers; operated applications across \textbf{5+ Linux servers} using Docker, GitHub Actions, monitoring, and incident response.
+}
+\def\ResumeProjects{%
+    \projectheading{Custom CRM/ERP Modules}{Employer Project}
+    \begin{itemize}
+        \item Delivered business workflows on a custom internal Python/PostgreSQL and React/Next.js platform, including customer/student records, order and logistics operations, document reporting, and task-status modules used in production.
+        \item Connected modules to external services through authenticated APIs and implemented operational exception handling, asynchronous job visibility, and configurable report generation.
+    \end{itemize}
+    \projectheading{AI Evaluation and Document Platform}{Employer Project}
+    \begin{itemize}
+        \item Finalized an \textbf{11-stage} intake-to-output pipeline combining OCR/OMR, barcode identification, document processing, AI evaluation, validation, recovery, and automated report delivery.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Market Intelligence Business Application -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Independently delivered a business application for \textbf{six internal users} with React/Vite/TypeScript dashboards, FastAPI services, a normalized PostgreSQL schema, authenticated APIs, scheduled data ingestion, and reporting.
+        \item Owned testing, debugging, Docker deployment, releases, monitoring, and production maintenance for the frontend, API, database, and worker stack.
+    \end{itemize}
+}
+\input{resume_common.tex}

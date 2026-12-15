@@ -1,0 +1,43 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Forward Deployed Engineer | Production AI Systems}
+\def\ResumeProfessionalSummary{Forward Deployed Engineer with nearly four years of full-time experience turning ambiguous operational requirements into deployed Python, LLM, data, and workflow solutions. Owns discovery, architecture, integration, rollout, monitoring, and production troubleshooting across 5+ Linux servers. Delivered model-integrated workflows for a 5,000-student program with structured validation, retry/backoff, fallback, and operational exception handling. Based in Dubai and available for customer-site travel across the UAE and region.}
+\def\ResumeSkills{%
+    \textbf{Production AI:} Vertex AI, Gemini, OpenRouter, fine-tuned models, structured validation, retry/backoff, fallback \\[1pt]
+    \textbf{Backend \& Data:} Python, Django, FastAPI, PostgreSQL, Redis, REST, GraphQL, distributed workers \\[1pt]
+    \textbf{Deployment \& Security:} Linux, Docker Compose, GitHub Actions, Nginx, TLS, SSH, firewalls, OAuth 2.0, JWT \\[1pt]
+    \textbf{Delivery \& Tooling:} Requirements discovery, rapid prototyping, rollout, incident response, Claude, Codex
+}
+\def\ResumeExperienceItems{%
+    \item Led technical discovery across operational teams, mapped ambiguous processes, translated requirements into architecture, and coordinated delivery across frontend, backend, and database engineers for systems serving \textbf{15+ schools}.
+    \item Owned Python services from data modeling and API design through integration, containerized deployment, rollout, monitoring, and production incident resolution across \textbf{5+ Linux servers}.
+    \item Delivered production AI evaluation for a \textbf{5,000-student program} using internally fine-tuned models through OpenRouter, Vertex AI, and Google Cloud APIs; processed \textbf{1,000 answer sheets within two hours}.
+    \item Implemented bounded model processing, structured response validation, retry/backoff, model fallback, and operational exception handling for reliable LLM-integrated workflows.
+    \item Finalized an \textbf{11-stage} data and AI pipeline with checkpoints, idempotency, retries, recovery, and dead-letter handling across intake, image processing, evaluation, and output generation.
+    \item Integrated Microsoft 365, OAuth-protected services, messaging, courier, and object-storage APIs into operational workflows; maintained n8n automation eliminating approximately \textbf{10 staff-hours of manual work daily}.
+    \item Built authenticated, rate-limited REST and GraphQL services and troubleshot identity, API, worker, database, Redis, storage, network, and third-party integration failures.
+    \item Co-developed a reusable Python package adopted across \textbf{10+ repositories by 6+ teams}, standardizing database pooling, file handling, and object-storage connectors.
+    \item Planned secure multi-provider storage for more than \textbf{2,000 daily files} and \textbf{200--300 GB of weekly ingestion} across AWS S3, MinIO, Google Cloud Storage, and Hetzner Object Storage.
+    \item Deployed Prometheus and Grafana across all production servers, used Sentry for application diagnostics, and supported rollouts, after-hours escalation, root-cause analysis, and iterative fixes.
+}
+\def\ResumeProjects{%
+    \projectheading{Production AI Evaluation Platform}{Employer Project}
+    \begin{itemize}
+        \item Integrated OCR/OMR, barcode identification, image processing, model evaluation, validation, fallback, recovery, and report generation into a monitored production workflow.
+        \item Reduced input file size by approximately \textbf{60\%} and implemented load-based scaling through PostgreSQL-backed work queues and Redis Pub/Sub.
+    \end{itemize}
+    \projectheading{Enterprise Workflow Integrations}{Employer Project}
+    \begin{itemize}
+        \item Connected Microsoft 365, messaging, courier, storage, CRM/ERP, and document systems through Python APIs and n8n, with authentication, exception handling, monitoring, and operational status visibility.
+    \end{itemize}
+    \projectheading{Zero-Downtime PostgreSQL Migration}{Employer Project}
+    \begin{itemize}
+        \item Migrated \textbf{150 GB of production data} to new infrastructure over one week with \textbf{no service downtime}, preserving availability throughout the cutover.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Market Intelligence Platform -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Independently converted user requirements into a deployed FastAPI, PostgreSQL, React, and GraphQL platform with authentication, scheduled data ingestion, Docker Compose, monitoring, and production maintenance.
+    \end{itemize}
+}
+\input{resume_common.tex}

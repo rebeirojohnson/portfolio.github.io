@@ -1,9 +1,15 @@
-\documentclass[12pt,a4paper]{article}
+\documentclass[10pt,a4paper]{article}
 
-\usepackage[margin=0.35in]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{Aptos}[
+    Extension=.ttf,
+    UprightFont=*,
+    BoldFont=*-Bold,
+    ItalicFont=*-Italic,
+    BoldItalicFont=*-Bold-Italic
+]
 \usepackage{xcolor}
 \usepackage{hyperref}
 \usepackage{enumitem}
@@ -12,7 +18,6 @@
 \usepackage{array}
 \usepackage{graphicx}
 \usepackage{microtype}
-
 \definecolor{sectionblue}{HTML}{1F5F8B}
 \definecolor{rulegray}{HTML}{C8D3DC}
 \definecolor{contactgray}{HTML}{43525C}
@@ -20,160 +25,123 @@
 \hypersetup{
     colorlinks=true,
     urlcolor=black,
-    linkcolor=black
+    linkcolor=black,
+    pdfborder={0 0 0}
 }
+
+% Disable automatic hyphenation
+\usepackage[none]{hyphenat}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Prevent words from extending beyond margins
+\emergencystretch=3em
+\sloppy
 
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlength{\tabcolsep}{0pt}
-\setlength{\fboxsep}{1.5pt}
-\setlength{\fboxrule}{0.6pt}
 \renewcommand{\baselinestretch}{1.0}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\setlength{\emergencystretch}{3em}
 
 \titleformat{\section}
-  {\fontsize{16}{19}\selectfont\bfseries\color{sectionblue}}
-  {}{0pt}{}[\vspace{2pt}{\color{rulegray}\titlerule}]
-\titlespacing*{\section}{0pt}{10pt}{6pt}
+  {\large\bfseries\color{sectionblue}}
+  {}{0pt}{}[\vspace{1pt}{\color{rulegray}\titlerule}]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
 
 \setlist[itemize]{
-    leftmargin=18pt,
-    itemsep=4pt,
-    topsep=2pt,
-    parsep=0pt,
-    partopsep=0pt
-}
-\setlist[enumerate]{
-    leftmargin=18pt,
-    itemsep=4pt,
-    topsep=2pt,
+    leftmargin=14pt,
+    itemsep=1.5pt,
+    topsep=1pt,
     parsep=0pt,
     partopsep=0pt
 }
 
-\newcommand{\resumeSubheading}[4]{
+\newcommand{\resumeSubheading}[4]{%
     \begin{tabularx}{\textwidth}{@{}X r@{}}
-        \textbf{#1} & #2 \\
-        #3 & #4 \\
+        \textbf{#1} & \textbf{#2} \\
+        \textit{#3} & \textit{#4} \\
     \end{tabularx}
 }
 
-\providecommand{\ResumeTargetTitle}{Python Developer}
-\providecommand{\ResumeProfessionalSummary}{Python Developer with 3+ years of hands-on experience turning operational needs into reliable backend systems. Experienced in scalable APIs, background processing, database performance, real-time workflows, and production operations across education and market-intelligence products.}
-\providecommand{\ResumeSkills}{%
-    \textbf{Languages \& Quality:} Python, Black, isort, mypy \\[2pt]
-    \textbf{Frameworks \& APIs:} Django, FastAPI, REST, GraphQL \\[2pt]
-    \textbf{Data:} PostgreSQL, Redis, MySQL \\[2pt]
-    \textbf{Cloud \& DevOps:} Docker, AWS S3, GitHub Actions \\[2pt]
-    \textbf{Automation \& Tools:} n8n, Git, virtualenv \\[2pt]
-    \textbf{Operations:} Nginx, Prometheus, Grafana, Sentry
-}
-\providecommand{\ResumeExperienceItems}{%
-    \item Led a \textbf{six-developer team} in building a distributed examination platform used by \textbf{15+ schools}, including a PostgreSQL-backed queue that processes \textbf{2,000+ background jobs daily} and scales across workers.
-    \item Reduced API response times by \textbf{50\%} across critical workflows by rewriting slow PostgreSQL queries, adding indexes, introducing caching, and reviewing execution plans.
-    \item Managed production infrastructure end to end, including provisioning, scaling, monitoring, incident response, backups, and Docker-based CI/CD, enabling reliable daily deployments in \textbf{under 15 minutes}.
-    \item Kept PostgreSQL replication lag below one minute and set up MinIO replication with practical disaster-recovery procedures, improving data availability and recovery readiness.
-    \item Built an adaptive worksheet workflow for a \textbf{5,000-student program}. In a test of \textbf{1,000 answer sheets}, analysis finished within \textbf{2 hours} and personalized remedial worksheets were generated and printed within \textbf{3 hours end to end}.
-    \item Replaced manual PowerPoint and Word workflows with an automated LaTeX pipeline, making PDF generation \textbf{10\(\times\) faster} and distributing output through Amazon S3.
-    \item Maintained 6--10 self-hosted n8n production workflows for \textbf{2 years}, synchronizing data among Microsoft services, PostgreSQL, Notion, and internal systems.
-}
-\providecommand{\ResumeTechnicalHighlights}{%
-    \item Built and operated REST and GraphQL APIs with token authentication, caching, rate limiting, and PostgreSQL-backed processing.
-    \item Used Prometheus, Grafana, and Sentry for production metrics, dashboards, error monitoring, and incident diagnosis.
-    \item Delivered containerized services through GitHub Actions, Nginx/TLS, and multi-provider infrastructure.
+\newcommand{\projectheading}[2]{%
+    \textbf{#1} \hfill \textit{#2}
 }
 
-\newcommand{\ResumeIdentityBlock}{%
-    {\fontsize{24}{28}\selectfont\textbf{JOHNSON REBEIRO}}\\[4pt]
-    {\fontsize{16}{19}\selectfont\bfseries\color{sectionblue}\ResumeTargetTitle}}
-
-\newcommand{\ResumeContactBlock}{%
-    \fontsize{12}{14}\selectfont\color{contactgray}%
-    \href{mailto:rebeirojohnson2001@gmail.com}{rebeirojohnson2001@gmail.com}
-    \enspace\textcolor{rulegray}{|}\enspace \ResumePhone
-    \enspace\textcolor{rulegray}{|}\enspace \ResumeLocation\\[5pt]
-    \href{https://portfolio-github-io.rebeirojohnson2001.workers.dev/}{Portfolio}
-    \enspace\textcolor{rulegray}{|}\enspace
-    \href{https://linkedin.com/in/johnsonrebeiro}{LinkedIn}
-    \enspace\textcolor{rulegray}{|}\enspace
-    \href{https://github.com/rebeirojohnson}{GitHub}}
+\providecommand{\ResumeTargetTitle}{Python Software Engineer}
+\providecommand{\ResumeProfessionalSummary}{Python Software Engineer with nearly four years of full-time experience building reliable backend services and operational automation.}
+\providecommand{\ResumeSkills}{\textbf{Languages:} Python}
+\providecommand{\ResumeExperienceItems}{\item Built and operated production Python systems.}
+\providecommand{\ResumeProjects}{\item Delivered backend and automation projects.}
 
 \begin{document}
-\fontsize{14}{17}\selectfont
-\normalsize
+\fontsize{10.5}{12.3}\selectfont
 
-\ifdefined\ResumePhotoPath
-    \begin{minipage}[c]{0.78\textwidth}
-        \ResumeIdentityBlock\\[9pt]
-        \ResumeContactBlock
-    \end{minipage}\hfill
-    \begin{minipage}[c]{0.17\textwidth}
-        \raggedleft
-        \fcolorbox{sectionblue}{white}{\includegraphics[height=2.75cm]{\ResumePhotoPath}}
-    \end{minipage}
-\else
-    \ResumeIdentityBlock\\[7pt]
-    \ResumeContactBlock
-\fi
-
-\par\vspace{10pt}{\color{sectionblue}\hrule height 0.8pt}\vspace{2pt}
+\noindent
+\begin{minipage}[c]{0.82\textwidth}
+    \centering
+    {\LARGE\bfseries JOHNSON REBEIRO}\\[3pt]
+    {\large\bfseries\color{sectionblue}\ResumeTargetTitle}\\[4pt]
+    {\small\color{contactgray}
+    \href{mailto:rebeirojohnson2001@gmail.com}{rebeirojohnson2001@gmail.com}
+    \enspace\textcolor{rulegray}{|}\enspace
+    \href{tel:+971543857954}{\ResumePhone}
+    \enspace\textcolor{rulegray}{|}\enspace \ResumeLocation\\[2pt]
+    \href{https://linkedin.com/in/johnsonrebeiro}{linkedin.com/in/johnsonrebeiro}
+    \enspace\textcolor{rulegray}{|}\enspace
+    \href{https://github.com/rebeirojohnson}{github.com/rebeirojohnson}\\[2pt]
+    \href{https://bit.ly/portfoliojohnson}{bit.ly/portfoliojohnson}
+    \enspace\textcolor{rulegray}{|}\enspace Immediately available}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.14\textwidth}
+    \raggedleft
+    \fcolorbox{sectionblue}{white}{\includegraphics[height=2.25cm]{../img/header/resume_photo.jpg}}
+\end{minipage}
+\vspace{1pt}
 
 \section{Professional Summary}
 \ResumeProfessionalSummary
 
-\section{Skills}
-{\fontsize{13}{16}\selectfont
-\small
+\section{Technical Skills}
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X@{}}
     \ResumeSkills
 \end{tabularx}
-}
 
 \section{Professional Experience}
-
 \resumeSubheading
 {Software Development Engineer}{March 2023 -- Present}
-{Learn Basics (Lighting Bees Private Limited)}{}
-{\small Software Developer Intern August 2022 -- March 2023}
-
+{Learn Basics (Lighting Bees Private Limited)}{Tamil Nadu, India}
 \begin{itemize}
     \ResumeExperienceItems
 \end{itemize}
 
-\section{Projects}
-
-\begin{enumerate}
-    \item \textbf{\href{https://greedandfear.in/}{\underline{Greed \& Fear}} -- Internal Stock Market Intelligence Tool}
-    \begin{itemize}
-        \item Built an internal market-intelligence platform used by \textbf{6+ users daily} for live stock dashboards, screening, market sentiment, and portfolio tracking.
-        \item Engineered \textbf{PostgreSQL and Redis-based background workers} to scrape near-real-time market data from BSE India, Moneycontrol, and related sources.
-        \item Developed historical analysis, alerts, and report/export workflows using \textbf{Python and PostgreSQL}.
-        \item Containerized application services and background workers with \textbf{Docker} for reliable deployment.
-    \end{itemize}
-\end{enumerate}
-
-\newpage
-\section{Technical Highlights}
-
+\vspace{2pt}
+\resumeSubheading
+{Software Developer Intern}{August 2022 -- March 2023}
+{Learn Basics (Lighting Bees Private Limited)}{Tamil Nadu, India}
 \begin{itemize}
-    \ResumeTechnicalHighlights
+    \item Transitioned to a full-time engineering role after contributing to Python application development, workflow automation, testing, and production support.
 \end{itemize}
 
-\section{Certifications}
+\newpage
+\begin{flushright}
+    {\small\color{contactgray}\textbf{JOHNSON REBEIRO} \enspace\textcolor{rulegray}{|}\enspace \ResumeTargetTitle \enspace\textcolor{rulegray}{|}\enspace Page 2}
+\end{flushright}
+\vspace{-9pt}
 
-\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r@{}}
-    \textbf{\href{https://portfolio-github-io.rebeirojohnson2001.workers.dev/files/courses/git.pdf}{\underline{Introduction to Git and GitHub}}} -- Google / Coursera & November 2022 \\[3pt]
-    \textbf{\href{https://portfolio-github-io.rebeirojohnson2001.workers.dev/files/certificate/hackerrank.pdf}{\underline{Python (Basic)}}} -- HackerRank & October 2022 \\[3pt]
-    \textbf{\href{https://portfolio-github-io.rebeirojohnson2001.workers.dev/files/certificate/javaiit.pdf}{\underline{Java Training}}} -- Spoken Tutorial Project, IIT Bombay & July 2022 \\[3pt]
-    \textbf{\href{https://portfolio-github-io.rebeirojohnson2001.workers.dev/files/certificate/latexiitb.pdf}{\underline{LaTeX Training}}} -- Spoken Tutorial Project, IIT Bombay & January 2022 \\[3pt]
-    \textbf{\href{https://portfolio-github-io.rebeirojohnson2001.workers.dev/files/courses/Micro.pdf}{\underline{Microsoft Technology Associate: Programming in Python}}} -- Microsoft & July 2021
-\end{tabularx}
+\section{Projects}
+\ResumeProjects
 
 \section{Education}
-
-\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r@{}}
-    \textbf{Bachelor of Engineering (Electronics \& Communication)} & \quad 2019 -- 2023 | CGPA: 7.61/10 \\
-    Yenepoya Institute of Technology, Mangalore, India & \\
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{Bachelor of Engineering -- Electronics \& Communication} & \textbf{2019 -- 2023} \\
+    Yenepoya Institute of Technology, Mangalore, India &
 \end{tabularx}
+
+\section{Certifications}
+\textbf{Microsoft Technology Associate} -- Microsoft, 2021
 
 \end{document}

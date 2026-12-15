@@ -1,0 +1,39 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{DevOps \& Infrastructure Engineer}
+\def\ResumeProfessionalSummary{DevOps \& Infrastructure Engineer with nearly four years of full-time software engineering experience operating Linux-based application infrastructure across 5+ servers. Owns containerized deployments, GitHub Actions, Nginx, monitoring, database operations, backups, and production troubleshooting, supporting 2--3 deployments per day in under 15 minutes while coordinating incident response and engineering delivery.}
+\def\ResumeSkills{%
+    \textbf{Systems \& Containers:} Linux, Ubuntu, Docker, Docker Compose, Python automation, shell scripting \\[1pt]
+    \textbf{Delivery \& Networking:} GitHub Actions, Nginx, TLS, SSH, firewalls, DNS, health checks \\[1pt]
+    \textbf{Observability \& Operations:} Prometheus, Grafana, Sentry, incident response, runbooks, troubleshooting \\[1pt]
+    \textbf{Data Reliability:} PostgreSQL, Redis, MinIO, replication, daily backups, restoration procedures
+}
+\def\ResumeExperienceItems{%
+    \item Operated production services across \textbf{5+ Linux servers}, owning provisioning, hardening, server-side debugging, production troubleshooting, DNS/domain management, and Nginx configuration.
+    \item Supported \textbf{2--3 daily deployments} in under \textbf{15 minutes} through container delivery and GitHub Actions, managing repository/environment secrets and GitHub tokens.
+    \item Deployed Prometheus and Grafana monitoring across all production servers, operated Sentry and alerting, and served as an after-hours escalation owner for cross-layer incidents.
+    \item Maintained PostgreSQL read replication below \textbf{one minute of lag}, operated a separate Hasura read service, and managed daily backups for \textbf{100--500 GB} with restoration procedures.
+    \item Planned object-storage capacity for peak daily intake above \textbf{2,000 student answer-sheet files} and \textbf{200--300 GB of weekly ingestion} across AWS S3, MinIO, Google Cloud Storage, and Hetzner Object Storage.
+    \item Operated native MinIO replication and self-hosted Redis and BookStack, keeping storage resilience, cache/queue, documentation, and application synchronization responsibilities distinct.
+    \item Implemented and integrated OCR/OMR engines, barcode identification, and image compression reducing file size by approximately \textbf{60\%} within the finalized \textbf{11-stage} intake-to-output evaluation pipeline.
+    \item Deployed report and remedial-workbook generation for approximately \textbf{2,000 students daily} using configurable LaTeX/MiKTeX templates and automated delivery.
+    \item Supported a company-private Python package used across \textbf{10+ internal repositories by 6+ teams} for pooled database access, file handling, and object-storage integrations.
+    \item Operated load-based autoscaling via PostgreSQL-backed queues and Redis Pub/Sub; diagnosed failures across APIs, workers, databases, storage, and AI integrations.
+}
+\def\ResumeProjects{%
+    \projectheading{Zero-Downtime Database Migration}{Employer Project}
+    \begin{itemize}
+        \item Completed a one-week migration of \textbf{150 GB of production PostgreSQL data} to new infrastructure with \textbf{no service downtime}, preserving availability throughout the cutover.
+    \end{itemize}
+    \projectheading{Hetzner Server Provisioning}{Employer Project}
+    \begin{itemize}
+        \item Built admin-protected Python/DRF tooling for on-demand deployment of Hetzner report-generation or processing servers, provisioning Ubuntu 24.04, SSH keys, labels, and Docker.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Greed \& Fear Operations -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Deployed an API and four scheduled ingestion workers with multi-service Docker Compose, restart policies, persistent data, external network boundaries, and a reverse-proxied production endpoint.
+        \item Operated Prometheus and Grafana with PostgreSQL, node, and container exporters for database, host, and service visibility.
+    \end{itemize}
+}
+\input{resume_common.tex}

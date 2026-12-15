@@ -1,0 +1,42 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{DevOps Engineer | AWS, CI/CD \& Reliability}
+\def\ResumeProfessionalSummary{DevOps Engineer with nearly four years of full-time software engineering experience operating secure, containerized production infrastructure across 5+ Linux servers. Owns AWS services, CI/CD, deployment automation, observability, database reliability, backups, and incident response, supporting 2--3 daily deployments in under 15 minutes and completing a 150 GB PostgreSQL migration with no service downtime.}
+\def\ResumeSkills{%
+    \textbf{Cloud \& Containers:} AWS EC2, AWS S3, Linux, Ubuntu, Docker, Docker Compose, MinIO \\[1pt]
+    \textbf{CI/CD \& Automation:} GitHub Actions, Git, Python automation, shell scripting, provider APIs \\[1pt]
+    \textbf{Security \& Networking:} Nginx, TLS, SSH keys, firewalls, DNS, secrets management, access controls \\[1pt]
+    \textbf{Reliability \& Monitoring:} Prometheus, Grafana, Sentry, PostgreSQL, Redis, replication, backups, incident response
+}
+\def\ResumeExperienceItems{%
+    \item Operated production applications across \textbf{5+ Linux servers}, including AWS EC2, with ownership of provisioning, OS hardening, Docker services, Nginx, TLS, DNS, firewalls, debugging, and incident response.
+    \item Maintained GitHub Actions CI/CD workflows and container delivery processes supporting \textbf{2--3 production deployments daily} in under \textbf{15 minutes}.
+    \item Managed repository and environment secrets, GitHub tokens, SSH keys, network controls, and privileged operational access using a security-first approach.
+    \item Deployed Prometheus and Grafana across all production servers, operated Sentry and alerting, and served as an after-hours escalation owner for application and infrastructure incidents.
+    \item Maintained PostgreSQL read replication below \textbf{one minute of lag}, operated a separate Hasura read service, and managed daily backups for \textbf{100--500 GB} with documented restoration procedures.
+    \item Planned resilient object-storage capacity for more than \textbf{2,000 daily files} and \textbf{200--300 GB of weekly ingestion} across AWS S3, MinIO, Google Cloud Storage, and Hetzner Object Storage.
+    \item Automated on-demand infrastructure provisioning through Python provider APIs, bootstrapping Ubuntu 24.04 servers with SSH keys, metadata, and Docker for processing workloads.
+    \item Implemented load-based autoscaling through PostgreSQL-backed work queues and Redis Pub/Sub; diagnosed performance and reliability issues across APIs, workers, databases, and storage.
+    \item Supported a company-private Python package used across \textbf{10+ repositories by 6+ teams}, standardizing database pooling, file handling, and object-storage integrations.
+    \item Reduced stored and transferred document size by approximately \textbf{60\%} through image-compression automation in an \textbf{11-stage} production processing pipeline.
+}
+\def\ResumeProjects{%
+    \projectheading{Zero-Downtime PostgreSQL Migration}{Employer Project}
+    \begin{itemize}
+        \item Migrated \textbf{150 GB of production PostgreSQL data} to new infrastructure over one week with \textbf{no service downtime}, preserving availability and validating the cutover through replication and recovery procedures.
+    \end{itemize}
+    \projectheading{Automated Compute Provisioning}{Employer Project}
+    \begin{itemize}
+        \item Built admin-protected Python/DRF tooling for on-demand server deployment through provider APIs, automating Ubuntu provisioning, SSH configuration, labels, and Docker bootstrap.
+    \end{itemize}
+    \projectheading{Production Observability Stack}{Employer and Independent Projects}
+    \begin{itemize}
+        \item Operated Prometheus and Grafana with PostgreSQL, node, and container exporters for database, host, and service monitoring, supported by Sentry application diagnostics and operational alerting.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Containerized Financial Data Platform -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Deployed an API and four scheduled market-data ingestion workers using multi-service Docker Compose, restart policies, persistent storage, isolated network boundaries, and a reverse-proxied production endpoint.
+    \end{itemize}
+}
+\input{resume_common.tex}

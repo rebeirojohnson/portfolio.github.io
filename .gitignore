@@ -6,3 +6,4 @@
 **/*.synctex.gz
 **/*.toc
 .env
+resumes/builds/**

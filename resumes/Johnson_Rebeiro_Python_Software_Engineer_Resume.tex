@@ -1,0 +1,41 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Python Software Engineer}
+\def\ResumeProfessionalSummary{Python Software Engineer with nearly four years of full-time experience developing production APIs, distributed workers, document-processing systems, and AI-integrated automation. Builds maintainable Django and FastAPI applications using PostgreSQL, Redis, asyncio, and concurrent processing, with measurable impact including 10x faster PDF generation, 50\% faster APIs, and workflows supporting 15+ schools.}
+\def\ResumeSkills{%
+    \textbf{Python Engineering:} Python, asyncio, concurrent I/O, exception handling, retries, ETL, OpenCV \\[1pt]
+    \textbf{Frameworks \& APIs:} Django, Django REST Framework, FastAPI, REST, GraphQL, Vertex AI/Gemini \\[1pt]
+    \textbf{Data \& Workers:} PostgreSQL, SQL, psycopg2, Redis, Kafka, background workers, data validation \\[1pt]
+    \textbf{Quality \& Delivery:} pytest, Black, isort, mypy, Git, Docker, GitHub Actions, LaTeX
+}
+\def\ResumeExperienceItems{%
+    \item Gathered requirements across teams, planned the architecture of Python services and document workflows for \textbf{15+ schools}, and delegated delivery across frontend, backend, and database engineers.
+    \item Reduced critical API response times by \textbf{50\%} using PostgreSQL query rewrites, indexes, execution-plan analysis, connection pooling, and caching.
+    \item Automated report and remedial-workbook generation for approximately \textbf{2,000 students daily} using configurable LaTeX/MiKTeX templates and automated delivery, running \textbf{10x faster}.
+    \item Planned file-storage workflows for peak daily intake above \textbf{2,000 student answer-sheet files} and \textbf{200--300 GB of weekly ingestion} across AWS S3, MinIO, Google Cloud Storage, and Hetzner Object Storage.
+    \item Implemented OCR and OMR engines and integrated them into an \textbf{11-stage} evaluation pipeline spanning intake, image processing, evaluation, and output/recovery; added barcode identification and image compression that reduced file size by approximately \textbf{60\%}.
+    \item Automated courier tracking for \textbf{50+ daily shipments} and maintained n8n and Microsoft 365 integrations, eliminating approximately \textbf{10 staff-hours of manual work daily}.
+    \item Built validated ETL and synchronization jobs with retries, logging, and tests; debugged production services across \textbf{5+ servers} and operated PostgreSQL read replication plus a separate Hasura read service.
+    \item Implemented load-based autoscaling for Lapis background workers using PostgreSQL-backed work queues and Redis Pub/Sub for coordination.
+    \item Deployed Prometheus and Grafana monitoring across all production servers for application, worker, database, and infrastructure visibility.
+}
+\def\ResumeProjects{%
+    \projectheading{Zero-Downtime Database Migration}{Employer Project}
+    \begin{itemize}
+        \item Completed a one-week migration of \textbf{150 GB of production PostgreSQL data} to new infrastructure with \textbf{no service downtime}, preserving availability throughout the cutover.
+    \end{itemize}
+    \projectheading{AI Answer-Sheet Evaluation}{Employer Project}
+    \begin{itemize}
+        \item Evaluated answers with internally fine-tuned models through OpenRouter, Vertex AI, and Google Cloud APIs using bounded concurrency, structured validation, retry/backoff, and fallback; processed \textbf{1,000 answer sheets within two hours}.
+    \end{itemize}
+    \projectheading{Company-Private Python Package}{Employer Project}
+    \begin{itemize}
+        \item Co-developed a company-private Python package used across \textbf{10+ internal repositories by 6+ teams} for database pooling, file operations, and unified AWS S3, MinIO, and Hetzner Object Storage access.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Greed \& Fear Data Pipelines -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Built scheduled ingestion and normalization workers with async database access, idempotent polling, resumable imports, and PostgreSQL-backed synchronization state.
+    \end{itemize}
+}
+\input{resume_common.tex}

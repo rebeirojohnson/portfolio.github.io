@@ -1,0 +1,39 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Senior Software Engineer | Python, Distributed Systems \& AI}
+\def\ResumeProfessionalSummary{Software Engineer with nearly four years of full-time experience translating business and technical requirements into scalable Python services, distributed processing workflows, React applications, and production AI automation. Owns architecture, data modeling, APIs, testing, deployment, observability, security, performance, and incident resolution for systems supporting 15+ schools. Coordinates cross-functional engineering delivery and uses Claude and Codex for AI-assisted development and debugging.}
+\def\ResumeSkills{%
+    \textbf{Software Architecture:} Python, Django, Django REST Framework, FastAPI, distributed workflows, background workers \\[1pt]
+    \textbf{Web, Data \& APIs:} React, Next.js, TypeScript, PostgreSQL, Redis, REST, GraphQL, advanced SQL \\[1pt]
+    \textbf{Cloud \& DevOps:} AWS, GCP, Hetzner, Linux, Docker Compose, GitHub Actions, Nginx, Prometheus, Grafana, Sentry \\[1pt]
+    \textbf{Quality, Security \& AI:} pytest, Vitest, Playwright, Cypress, mypy, OAuth 2.0, JWT, rate limiting, Claude, Codex
+}
+\def\ResumeExperienceItems{%
+    \item Translated functional and operational requirements into technical designs for systems used by \textbf{15+ schools}, coordinating delivery across a six-developer frontend, backend, and database team.
+    \item Owned Django, Django REST Framework, and FastAPI services from relational data modeling and API design through authentication, integration, automated testing, deployment, observability, and production support.
+    \item Designed an \textbf{11-stage} distributed processing workflow with checkpoints, idempotency, retries, recovery, dead-letter handling, and load-based worker scaling through PostgreSQL queues and Redis Pub/Sub.
+    \item Improved critical API response times by \textbf{50\%} through PostgreSQL query rewrites, targeted indexes, execution-plan analysis, connection pooling, and Redis caching.
+    \item Built React/Next.js interfaces and Python APIs for CRM/ERP workflows covering customer records, orders/logistics, reports/documents, and workflow/task status.
+    \item Built authenticated and rate-limited REST and GraphQL services using OAuth 2.0, JWT, and session controls; resolved application, data, integration, performance, and security edge cases.
+    \item Built validated ETL and synchronization jobs with automated tests, retry handling, structured logging, idempotent execution, and resumable processing.
+    \item Delivered production LLM workflows using Vertex AI and Gemini with bounded concurrency, structured response validation, retry/backoff, fallback, and operational exception handling for a \textbf{5,000-student program}.
+    \item Co-developed a reusable Python package adopted across \textbf{10+ repositories by 6+ teams}, standardizing database pooling, file operations, and object-storage integrations.
+    \item Operated containerized applications across \textbf{5+ Linux servers} in cloud and self-hosted environments using GitHub Actions and Nginx; deployed Prometheus/Grafana and used Sentry for diagnosis.
+}
+\def\ResumeProjects{%
+    \projectheading{\href{https://greedandfear.in/}{Market Intelligence Platform -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Independently translated user requirements into a full-stack architecture with React/Vite/TypeScript dashboards, FastAPI services, a normalized PostgreSQL schema, JWT/HttpOnly sessions, and an authenticated GraphQL proxy.
+        \item Built scheduled, idempotent ingestion workers and deployed the frontend, API, database, and monitoring stack with Docker Compose; owned testing, debugging, releases, and production maintenance.
+    \end{itemize}
+    \projectheading{Distributed AI Evaluation Platform}{Employer Project}
+    \begin{itemize}
+        \item Integrated OCR/OMR, image processing, AI evaluation, validation, fallback, recovery, and output generation; processed \textbf{1,000 answer sheets within two hours} and reduced input size by approximately \textbf{60\%}.
+    \end{itemize}
+    \projectheading{Zero-Downtime PostgreSQL Migration}{Employer Project}
+    \begin{itemize}
+        \item Migrated \textbf{150 GB of production data} to new infrastructure over one week with \textbf{no service downtime}, preserving availability throughout the cutover.
+    \end{itemize}
+}
+\input{resume_common.tex}

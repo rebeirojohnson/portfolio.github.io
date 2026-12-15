@@ -1,0 +1,39 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Python Full Stack Developer (Backend-Focused)}
+\def\ResumeProfessionalSummary{Backend-focused Python Full Stack Developer with nearly four years of full-time experience delivering Django, FastAPI, PostgreSQL, and Redis applications with production web interfaces. Builds APIs, authentication flows, operational dashboards, forms, charts, and workflow tools using React and Next.js while retaining ownership of backend architecture, deployment, performance, and reliability for systems supporting 15+ schools.}
+\def\ResumeSkills{%
+    \textbf{Backend:} Python, Django, Django REST Framework, FastAPI, PostgreSQL, Redis, background jobs \\[1pt]
+    \textbf{Web Application Development:} React, Next.js, TypeScript, JavaScript, HTML, CSS, Vite \\[1pt]
+    \textbf{APIs \& Authentication:} REST, GraphQL, Hasura, OAuth 2.0, JWT, HttpOnly sessions \\[1pt]
+    \textbf{Delivery \& Quality:} CRM/ERP workflows, Docker Compose, GitHub Actions, Nginx, Vitest, Playwright, Cypress
+}
+\def\ResumeExperienceItems{%
+    \item Gathered requirements across teams, planned the architecture for a platform used by \textbf{15+ schools}, and delegated work across frontend, backend, and database engineers.
+    \item Built Django REST Framework and FastAPI services with PostgreSQL, Redis-backed processing, authentication, rate limiting, and operational status APIs.
+    \item Implemented load-based autoscaling for Lapis background workers using PostgreSQL-backed work queues and Redis Pub/Sub for coordination.
+    \item Improved critical API response times by \textbf{50\%} through SQL rewrites, targeted indexes, execution-plan analysis, connection pooling, and caching.
+    \item Co-developed a company-private Python package used across \textbf{10+ internal repositories by 6+ teams} for database pooling, file handling, and object-storage integrations.
+    \item Planned storage for peak daily intake above \textbf{2,000 student answer-sheet files} and \textbf{200--300 GB of weekly ingestion} across AWS S3, MinIO, Google Cloud Storage, and Hetzner Object Storage.
+    \item Built controls for report and remedial-workbook generation serving approximately \textbf{2,000 students daily} with configurable LaTeX/MiKTeX templates and automated delivery.
+    \item Implemented React/Next.js interfaces for internal CRM/ERP modules covering student/customer records, orders/logistics, reports/documents, and workflow/task status.
+    \item Implemented and integrated OCR/OMR engines, barcode identification, and image compression reducing file size by approximately \textbf{60\%} into an \textbf{11-stage} intake-to-output evaluation pipeline.
+    \item Operated PostgreSQL read replication and a separate Hasura read service; troubleshot APIs, workers, databases, storage, and frontend integrations across \textbf{5+ servers}.
+}
+\def\ResumeProjects{%
+    \projectheading{Zero-Downtime Database Migration}{Employer Project}
+    \begin{itemize}
+        \item Completed a one-week migration of \textbf{150 GB of production PostgreSQL data} to new infrastructure with \textbf{no service downtime}, preserving availability throughout the cutover.
+    \end{itemize}
+    \projectheading{Learn Basics Operations Dashboard}{Employer Project}
+    \begin{itemize}
+        \item Contributed React/Next.js interfaces for document workflows, long-running job status, template customization, and one-click LaTeX report/remedial workbook generation.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Greed \& Fear Market Intelligence Platform -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Owned end-to-end delivery for \textbf{six internal users}: React/Vite/TypeScript dashboards, FastAPI APIs, PostgreSQL, JWT/HttpOnly sessions, and an authenticated Hasura/GraphQL proxy.
+        \item Built scheduled ingestion workers and deployed the API, frontend, database, and monitoring stack with Docker Compose, Prometheus, and Grafana.
+    \end{itemize}
+}
+\input{resume_common.tex}

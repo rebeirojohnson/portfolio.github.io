@@ -1,0 +1,44 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Cloud Infrastructure Engineer}
+\def\ResumeProfessionalSummary{Cloud Infrastructure Engineer with nearly four years of full-time software engineering experience designing and operating compute, storage, database, and application infrastructure across AWS, Google Cloud, Cloudflare, Hetzner, and MinIO. Evaluates workload placement by cost, performance, reliability, and storage needs while owning provider automation, replication, backup, security, and production operations.}
+\def\ResumeSkills{%
+    \textbf{Cloud \& Storage:} AWS EC2, AWS S3, Google Cloud Storage, Cloudflare R2, Hetzner Cloud/Object Storage, MinIO \\[1pt]
+    \textbf{Provisioning \& Compute:} Python provider APIs, Linux/Ubuntu, Docker Compose, workload placement, capacity planning \\[1pt]
+    \textbf{Networking \& Security:} Nginx, TLS, SSH keys, firewalls, DNS/domain management, GitHub secrets \\[1pt]
+    \textbf{Data \& Operations:} PostgreSQL, Hasura, Redis, BookStack, replication, backups, Prometheus, Grafana, Sentry
+}
+\def\ResumeExperienceItems{%
+    \item Joined Learn Basics as an \textbf{early engineering hire during the startup growth phase}, evaluating compute and storage placement across AWS, Google Cloud, Cloudflare, Hetzner, and self-hosted infrastructure by cost, performance, reliability, and workload fit.
+    \item Operated AWS EC2/S3, Google Cloud Storage, Cloudflare R2, Hetzner Cloud/Object Storage, and MinIO for application, document, and backup workloads spanning \textbf{100--500 GB}.
+    \item Planned multi-provider storage capacity for peak daily intake above \textbf{2,000 student answer-sheet files} and \textbf{200--300 GB of weekly ingestion}, balancing workload fit, access patterns, reliability, and performance.
+    \item Managed \textbf{5+ servers}, including Docker, DNS/domains, Nginx/TLS, SSH/firewalls, GitHub tokens and repository/environment secrets, monitoring, debugging, and incident response.
+    \item Maintained PostgreSQL read replication below \textbf{one minute of lag}, a separate Hasura read service, daily backups, and restoration procedures.
+    \item Operated native MinIO replication plus self-hosted Redis and BookStack, separating storage, processing, documentation, and synchronization responsibilities.
+    \item Standardized database pooling, file operations, and object-storage access through a company-private Python package used across \textbf{10+ internal repositories by 6+ teams}.
+    \item Implemented and integrated OCR/OMR engines, barcode identification, and compression reducing file size by approximately \textbf{60\%} within the finalized \textbf{11-stage} intake-to-output evaluation pipeline.
+    \item Deployed report and remedial-workbook generation for approximately \textbf{2,000 students daily} using configurable LaTeX/MiKTeX templates and automated delivery.
+    \item Implemented load-based autoscaling using PostgreSQL-backed work queues and Redis Pub/Sub coordination.
+    \item Deployed Prometheus and Grafana monitoring across all production servers, used Sentry for application visibility, and supported \textbf{2--3 daily deployments} in under \textbf{15 minutes}.
+}
+\def\ResumeProjects{%
+    \projectheading{Zero-Downtime Database Migration}{Employer Project}
+    \begin{itemize}
+        \item Completed a one-week migration of \textbf{150 GB of production PostgreSQL data} to new infrastructure with \textbf{no service downtime}, preserving availability throughout the cutover.
+    \end{itemize}
+    \projectheading{Multi-Provider Document Storage}{Employer Project}
+    \begin{itemize}
+        \item Designed one-way Hetzner-to-SharePoint synchronization with explicit source-of-truth rules, reconciliation, path normalization, stale-file handling, and recoverable processing.
+        \item Placed document workloads across object-storage providers according to access pattern, reliability, performance, and storage requirements without conflating AWS S3 with S3-compatible services.
+    \end{itemize}
+    \projectheading{Hetzner Compute Provisioning}{Employer Project}
+    \begin{itemize}
+        \item Automated on-demand deployment of Hetzner report-generation or processing servers through Python provider APIs with Ubuntu 24.04, SSH keys, labels, and Docker bootstrap.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Greed \& Fear Service Topology -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Deployed containerized API, PostgreSQL, website, and scheduled-worker components with persistent data and explicit network boundaries; operated Prometheus/Grafana monitoring without attributing an unverified hosting provider.
+    \end{itemize}
+}
+\input{resume_common.tex}

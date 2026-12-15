@@ -1,0 +1,43 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Site Reliability Engineer | Data Platforms \& Storage}
+\def\ResumeProfessionalSummary{Site Reliability and Data Infrastructure Engineer with nearly four years of full-time experience designing and operating data-intensive production platforms across cloud and self-hosted environments. Owns object storage, database resilience, containerized services, secure networking, observability, backup and recovery, capacity planning, and incident response. Translates operational requirements into reliable architectures for high-volume document and AI data pipelines. Based in Dubai and available to travel across the UAE.}
+\def\ResumeSkills{%
+    \textbf{Data Platforms \& Storage:} AWS S3, Google Cloud Storage, Cloudflare R2, Hetzner Object Storage, MinIO, PostgreSQL \\[1pt]
+    \textbf{Reliability \& Protection:} Replication, daily backups, restoration, reconciliation, capacity planning, incident response \\[1pt]
+    \textbf{Cloud, Containers \& Network:} AWS EC2, Linux, Docker Compose, Nginx, TLS, SSH, firewalls, DNS \\[1pt]
+    \textbf{Observability \& AI Data:} Prometheus, Grafana, Sentry, Redis, Vertex AI, Gemini, Python automation
+}
+\def\ResumeExperienceItems{%
+    \item Gathered requirements across operational teams, evaluated technical constraints, and planned data and application architecture for production systems serving \textbf{15+ schools}.
+    \item Evaluated compute and storage placement across AWS, Google Cloud, Cloudflare, Hetzner, and self-hosted infrastructure by capacity, access pattern, performance, reliability, and workload fit.
+    \item Operated object, file-processing, database, and backup workloads spanning \textbf{100--500 GB} across AWS S3, Google Cloud Storage, Cloudflare R2, Hetzner Object Storage, and MinIO.
+    \item Planned storage capacity for more than \textbf{2,000 daily files} and \textbf{200--300 GB of weekly ingestion}, balancing throughput, durability, recovery, and provider-specific requirements.
+    \item Maintained PostgreSQL read replication below \textbf{one minute of lag}, a separate Hasura read service, daily backups, and documented restoration procedures.
+    \item Operated native MinIO replication and designed recoverable cross-platform document synchronization with source-of-truth rules, reconciliation, path normalization, and stale-file handling.
+    \item Managed production services across \textbf{5+ Linux servers}, including Docker, Nginx/TLS, DNS, SSH/firewalls, secrets, monitoring, server-side debugging, and incident response.
+    \item Deployed Prometheus and Grafana across all production servers, used Sentry for application visibility, and diagnosed failures across APIs, workers, databases, storage, and AI integrations.
+    \item Standardized database pooling, file operations, and object-storage access through a reusable Python package adopted across \textbf{10+ repositories by 6+ teams}.
+    \item Built an \textbf{11-stage} AI data pipeline with validation, checkpoints, retries, recovery, and model fallback; processed \textbf{1,000 answer sheets within two hours} for a 5,000-student program.
+}
+\def\ResumeProjects{%
+    \projectheading{Multi-Provider Data Storage Architecture}{Employer Project}
+    \begin{itemize}
+        \item Placed production document and backup workloads across cloud and self-hosted object storage according to access patterns, performance, resilience, and capacity requirements.
+        \item Designed one-way Hetzner-to-SharePoint synchronization with explicit ownership, reconciliation, recoverable processing, path normalization, and stale-file handling.
+    \end{itemize}
+    \projectheading{Zero-Downtime PostgreSQL Migration}{Employer Project}
+    \begin{itemize}
+        \item Migrated \textbf{150 GB of production data} to new infrastructure over one week with \textbf{no service downtime}, preserving availability throughout the cutover.
+    \end{itemize}
+    \projectheading{AI Data Processing Platform}{Employer Project}
+    \begin{itemize}
+        \item Integrated OCR/OMR, barcode identification, compression, and AI evaluation into a monitored, recoverable pipeline, reducing file size by approximately \textbf{60\%} before model processing.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Containerized Data Platform -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Deployed API, PostgreSQL, web, and scheduled-ingestion services with Docker Compose, persistent data, explicit network boundaries, and Prometheus/Grafana monitoring.
+    \end{itemize}
+}
+\input{resume_common.tex}
