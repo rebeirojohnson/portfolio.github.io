@@ -1,0 +1,44 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{AI Product Engineer | Full-Stack AI Applications}
+\def\ResumeProfessionalSummary{AI Product Engineer with nearly four years of full-time experience turning ambiguous operational requirements into deployed full-stack and production AI applications. Builds React and TypeScript interfaces, Python/FastAPI services, PostgreSQL data platforms, distributed processing workflows, and LLM integrations. Owns discovery, architecture, implementation, testing, deployment, monitoring, and iterative production improvement for systems supporting 15+ schools. Based in the UAE and available for on-site delivery and regional travel.}
+\def\ResumeSkills{%
+    \textbf{Product Engineering:} Requirements discovery, process mapping, rapid prototyping, stakeholder collaboration, rollout \\[1pt]
+    \textbf{Full-Stack Development:} React, Next.js, TypeScript, Python, FastAPI, Django, REST, GraphQL \\[1pt]
+    \textbf{Data \& Production AI:} PostgreSQL, Redis, distributed workers, Vertex AI, Gemini, OpenRouter, LLM workflows, OCR/OMR \\[1pt]
+    \textbf{Cloud \& Reliability:} AWS, GCP, Linux, Docker Compose, GitHub Actions, Nginx, Prometheus, Grafana, Sentry
+}
+\def\ResumeExperienceItems{%
+    \item Led technical discovery with operational stakeholders, mapped complex manual workflows, resolved ambiguous requirements, and translated user needs into architecture and delivery plans for systems serving \textbf{15+ schools}.
+    \item Coordinated implementation across a six-developer frontend, backend, and database team while owning Python services from data modelling and API design through deployment, rollout, and production support.
+    \item Built React/Next.js interfaces and Python APIs for CRM/ERP workflows covering customer records, orders, logistics, reports, document processing, and operational task status.
+    \item Delivered production AI evaluation for a \textbf{5,000-student program} using internally fine-tuned models through OpenRouter, Vertex AI, and Google Cloud APIs; processed \textbf{1,000 answer sheets within two hours}.
+    \item Implemented bounded model processing, structured response validation, retry/backoff, model fallback, and operational exception handling for reliable LLM-integrated applications.
+    \item Designed an \textbf{11-stage} distributed data and AI workflow with checkpoints, idempotency, retries, recovery, dead-letter handling, and load-based worker scaling through PostgreSQL queues and Redis Pub/Sub.
+    \item Delivered cross-system Python and n8n automation supporting \textbf{50+ daily shipments} and eliminating approximately \textbf{10 staff-hours of manual work daily}.
+    \item Improved critical API response times by \textbf{50\%} through PostgreSQL query rewrites, targeted indexes, execution-plan analysis, connection pooling, and Redis caching.
+    \item Co-developed a reusable Python package adopted across \textbf{10+ repositories by 6+ teams}, standardizing database pooling, file operations, and multi-provider object-storage integrations.
+    \item Operated containerized applications across \textbf{5+ Linux servers} using GitHub Actions and Nginx; deployed Prometheus/Grafana, used Sentry for diagnostics, and resolved cross-layer production incidents.
+}
+\def\ResumeProjects{%
+    \projectheading{\href{https://greedandfear.in/}{Market Intelligence Platform -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Independently translated user requirements into a full-stack product with React/Vite/TypeScript dashboards, FastAPI services, a normalized PostgreSQL schema, JWT/HttpOnly sessions, and an authenticated GraphQL proxy.
+        \item Built scheduled data-ingestion workers and deployed the frontend, API, database, and monitoring stack with Docker Compose; owns testing, debugging, releases, and production maintenance.
+    \end{itemize}
+    \projectheading{Production AI Evaluation Platform}{Employer Project}
+    \begin{itemize}
+        \item Integrated OCR/OMR, barcode identification, image processing, model evaluation, structured validation, fallback, recovery, and report generation into a monitored production workflow.
+        \item Reduced input file size by approximately \textbf{60\%} and supported more than \textbf{2,000 daily files} with \textbf{200--300 GB of weekly ingestion} across distributed processing and object storage.
+    \end{itemize}
+    \projectheading{Enterprise Workflow Integrations}{Employer Project}
+    \begin{itemize}
+        \item Connected Microsoft 365, messaging, courier, storage, CRM/ERP, and document systems through authenticated Python APIs and n8n with exception handling and operational visibility.
+    \end{itemize}
+    \projectheading{Zero-Downtime PostgreSQL Migration}{Employer Project}
+    \begin{itemize}
+        \item Migrated \textbf{150 GB of production data} to new infrastructure over one week with \textbf{no service downtime}, preserving availability throughout the cutover.
+    \end{itemize}
+}
+\input{resume_common.tex}

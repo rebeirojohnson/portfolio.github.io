@@ -1,0 +1,43 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{AI Transformation Engineer | GenAI, Strategy \& Automation}
+\def\ResumeProfessionalSummary{AI Transformation Engineer with nearly four years of full-time experience assessing operational processes and turning business requirements into production AI, data, and automation solutions. Combines process discovery, solution evaluation, architecture, implementation planning, engineering coordination, scalability assessment, rollout, and production support. Delivered reliable GenAI workflows for a 5,000-student program and automation eliminating approximately 10 staff-hours of manual work daily. Based in the UAE and immediately available.}
+\def\ResumeSkills{%
+    \textbf{AI Transformation:} Process assessment, requirements analysis, solution evaluation, implementation planning, stakeholder coordination \\[1pt]
+    \textbf{AI \& Automation:} Generative AI, LLM workflows, Vertex AI, Gemini, OpenRouter, fine-tuned models, OCR/OMR, n8n \\[1pt]
+    \textbf{Engineering \& Data:} Python, Django, FastAPI, PostgreSQL, advanced SQL, Redis, REST, GraphQL, React, Next.js \\[1pt]
+    \textbf{Delivery \& Operations:} Architecture, rapid prototyping, testing, Docker, GitHub Actions, monitoring, incident response
+}
+\def\ResumeExperienceItems{%
+    \item Led technical discovery across operational teams, mapped existing processes, resolved ambiguous requirements, and planned architecture for systems serving \textbf{15+ schools}.
+    \item Translated business needs into technical designs and coordinated implementation across frontend, backend, and database engineers, aligning data, API, interface, and operational requirements.
+    \item Evaluated and integrated multiple AI delivery options, including internally fine-tuned models through OpenRouter, Vertex AI, Gemini, and Google Cloud APIs, with fallback paths for production reliability.
+    \item Delivered AI-assisted evaluation for a \textbf{5,000-student program}, processing \textbf{1,000 answer sheets within two hours} through reliable model-integrated workflows.
+    \item Finalized an \textbf{11-stage} intake-to-output platform combining OCR/OMR, barcode identification, document processing, AI evaluation, validation, reporting, and recovery.
+    \item Designed structured response validation, bounded processing, retry/backoff, model fallback, checkpoints, idempotency, and exception handling to make GenAI workflows operationally dependable.
+    \item Assessed workload scale and designed distributed processing and storage for more than \textbf{2,000 daily files} and \textbf{200--300 GB of weekly ingestion} using PostgreSQL queues, Redis Pub/Sub, and multi-provider object storage.
+    \item Identified cross-system automation opportunities and maintained Python and n8n workflows supporting \textbf{50+ daily shipments}, eliminating approximately \textbf{10 staff-hours of manual work daily}.
+    \item Built operational dashboards, reports, job-status interfaces, and configurable document workflows so teams could monitor processing, exceptions, and outcomes.
+    \item Operated AI and business applications across \textbf{5+ Linux servers}; used Prometheus, Grafana, and Sentry to monitor adoption-critical workflows, diagnose failures, and guide iterative improvements.
+}
+\def\ResumeProjects{%
+    \projectheading{Production AI Evaluation Transformation}{Employer Project}
+    \begin{itemize}
+        \item Converted a multi-step document-evaluation process into a monitored AI workflow spanning intake, OCR/OMR, image processing, model evaluation, validation, recovery, and automated report delivery.
+        \item Balanced throughput, reliability, and operational control through load-based worker scaling, structured model outputs, fallback, checkpoints, and visible exception handling.
+    \end{itemize}
+    \projectheading{AI and Workflow Solution Integration}{Employer Project}
+    \begin{itemize}
+        \item Connected AI, Microsoft 365, messaging, courier, CRM/ERP, storage, and document systems through Python APIs and n8n, with authentication, monitoring, and operational status visibility.
+    \end{itemize}
+    \projectheading{Custom CRM/ERP Process Optimisation}{Employer Project}
+    \begin{itemize}
+        \item Mapped and digitised workflows for customer/student records, orders/logistics, reports/documents, and task management through Python/PostgreSQL services and React/Next.js interfaces.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Market Intelligence Business Application -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Independently translated user requirements into a deployed React, FastAPI, and PostgreSQL application with authenticated dashboards, scheduled data ingestion, reporting, Docker, and production monitoring.
+    \end{itemize}
+}
+\input{resume_common.tex}

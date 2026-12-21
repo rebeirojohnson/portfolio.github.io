@@ -9,6 +9,7 @@ $datedFileSuffix = $buildDate.ToString('dd_MMMM')
 $resumeSources = @(
     'Johnson_Rebeiro_Python_Software_Engineer_Resume.tex',
     'Johnson_Rebeiro_Backend_Software_Engineer_Resume.tex',
+    'Johnson_Rebeiro_Business_Process_Automation_AI_Architect_Resume.tex',
     'Johnson_Rebeiro_DevOps_Infrastructure_Engineer_Resume.tex',
     'Johnson_Rebeiro_DevOps_Engineer_Financial_Systems_Resume.tex',
     'Johnson_Rebeiro_Forward_Deployed_Engineer_Resume.tex',
@@ -17,6 +18,8 @@ $resumeSources = @(
     'Johnson_Rebeiro_Python_Full_Stack_Developer_Resume.tex',
     'Johnson_Rebeiro_Full_Stack_Software_Engineer_Resume.tex',
     'Johnson_Rebeiro_AI_ERP_Software_Engineer_Resume.tex',
+    'Johnson_Rebeiro_AI_Transformation_Engineer_Resume.tex',
+    'Johnson_Rebeiro_AI_Business_Transformation_Automation_Specialist_Resume.tex',
     'Johnson_Rebeiro_CRM_Automation_Developer_Resume.tex',
     'Johnson_Rebeiro_Site_Reliability_Engineer_Data_Platforms_Resume.tex',
     'Johnson_Rebeiro_Senior_Software_Engineer_IT_Resume.tex'
