@@ -1,0 +1,38 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Backend Engineer | Python \& AI Integrations}
+\def\ResumeProfessionalSummary{Backend and AI Product Engineer with nearly four years of full-time experience integrating production LLM services into Python applications, APIs, operational workflows, and customer-facing interfaces. Builds FastAPI and Django services, React applications, PostgreSQL data platforms, and resilient AI workflows using structured validation, bounded concurrency, retries, fallback, and production monitoring. Owns features from requirements and architecture through deployment, observability, and iterative improvement.}
+\def\ResumeSkills{%
+    \textbf{Backend \& APIs:} Python, FastAPI, Django, Django REST Framework, REST, GraphQL, PostgreSQL, Redis \\[1pt]
+    \textbf{AI Integration:} Vertex AI, Gemini, OpenRouter, LLM APIs, structured outputs, bounded concurrency, retries, fallback \\[1pt]
+    \textbf{Product Development:} React, Next.js, TypeScript, dashboards, CRM/ERP workflows, third-party integrations \\[1pt]
+    \textbf{Delivery \& Observability:} Docker, GitHub Actions, Prometheus, Grafana, Sentry, pytest, Playwright, Claude, Codex
+}
+\def\ResumeExperienceItems{%
+    \item Delivered production AI evaluation for a \textbf{5,000-student program} using internally fine-tuned models through OpenRouter, Vertex AI, and Google Cloud APIs; processed \textbf{1,000 answer sheets within two hours}.
+    \item Implemented bounded model processing, structured response validation, retry/backoff, provider fallback, and operational exception handling to make LLM-integrated services resilient in production.
+    \item Owned Django, Django REST Framework, and FastAPI services from relational data modelling and API design through authentication, integration, automated testing, deployment, monitoring, and production support.
+    \item Built React/Next.js interfaces and Python APIs for CRM/ERP workflows covering customer records, orders, logistics, reports, document processing, and operational task status.
+    \item Integrated Microsoft 365, messaging, courier, cloud-storage, and AI-provider services through authenticated Python APIs with validation, retries, structured error handling, and operational logging.
+    \item Co-developed a reusable Python package adopted across \textbf{10+ repositories by 6+ teams}, standardizing database pooling, file operations, and multi-provider service integrations.
+    \item Designed an \textbf{11-stage} distributed data and AI workflow with checkpoints, idempotency, retries, recovery, dead-letter handling, and load-based worker scaling through PostgreSQL queues and Redis Pub/Sub.
+    \item Operated containerized applications across \textbf{5+ Linux servers} using Docker, GitHub Actions, and Nginx; deployed Prometheus/Grafana, used Sentry for diagnostics, and resolved cross-layer production incidents.
+    \item Led technical discovery with operational stakeholders and coordinated implementation across a six-developer frontend, backend, and database team for systems supporting \textbf{15+ schools}.
+}
+\def\ResumeProjects{%
+    \projectheading{Production AI Evaluation Platform}{Employer Project}
+    \begin{itemize}
+        \item Integrated OCR/OMR, barcode identification, image processing, model evaluation, structured validation, fallback, recovery, and report generation into a monitored production workflow.
+        \item Reduced input file size by approximately \textbf{60\%} and supported more than \textbf{2,000 daily files} with \textbf{200--300 GB of weekly ingestion} across distributed processing and object storage.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Market Intelligence Platform -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Independently delivered React/TypeScript dashboards, FastAPI services, PostgreSQL, authenticated data access, and scheduled ingestion workers; owns testing, deployment, monitoring, and maintenance.
+    \end{itemize}
+    \projectheading{Enterprise Workflow Integrations}{Employer Project}
+    \begin{itemize}
+        \item Connected Microsoft 365, messaging, courier, storage, CRM/ERP, and document systems through authenticated Python APIs and n8n with exception handling and operational visibility.
+    \end{itemize}
+}
+\input{resume_common.tex}

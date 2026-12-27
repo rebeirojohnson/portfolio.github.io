@@ -9,6 +9,11 @@ $datedFileSuffix = $buildDate.ToString('dd_MMMM')
 $resumeSources = @(
     'Johnson_Rebeiro_Python_Software_Engineer_Resume.tex',
     'Johnson_Rebeiro_Backend_Software_Engineer_Resume.tex',
+    'Johnson_Rebeiro_Backend_Cloud_Platform_Engineer_Esri_Resume.tex',
+    'Johnson_Rebeiro_AI_Software_Engineer_Freshfields_Resume.tex',
+    'Johnson_Rebeiro_Forward_Deployed_AI_Engineer_Etihad_Resume.tex',
+    'Johnson_Rebeiro_Back_End_Developer_Resume.tex',
+    'Johnson_Rebeiro_AI_Product_Engineer_Resume.tex',
     'Johnson_Rebeiro_Business_Process_Automation_AI_Architect_Resume.tex',
     'Johnson_Rebeiro_DevOps_Infrastructure_Engineer_Resume.tex',
     'Johnson_Rebeiro_DevOps_Engineer_Financial_Systems_Resume.tex',
@@ -63,12 +68,22 @@ try {
 
     $supportPatterns = @(
         '*.aux',
+        '*.bbl',
+        '*.bcf',
+        '*.blg',
         '*.fdb_latexmk',
         '*.fls',
         '*.log',
+        '*.lof',
+        '*.lot',
+        '*.nav',
         '*.out',
+        '*.run.xml',
+        '*.snm',
         '*.synctex.gz',
-        '*.toc'
+        '*.toc',
+        '*.vrb',
+        '*.xdv'
     )
 
     foreach ($pattern in $supportPatterns) {

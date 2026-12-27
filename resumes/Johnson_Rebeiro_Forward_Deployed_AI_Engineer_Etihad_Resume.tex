@@ -1,0 +1,39 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Forward Deployed AI Engineer | Production AI Systems}
+\def\ResumeProfessionalSummary{Forward Deployed AI Engineer with nearly four years of full-time experience embedding with operational stakeholders to turn ambiguous problems into deployed Python, LLM, data, and workflow solutions. Owns discovery, architecture, implementation, secure integration, rollout, observability, and production improvement. Delivered multi-step AI workflows using Vertex AI, Gemini, and OpenRouter for a 5,000-student program, alongside automation eliminating approximately 10 staff-hours of manual work daily.}
+\def\ResumeSkills{%
+    \textbf{Production AI:} Vertex AI, Gemini, OpenRouter, LLM APIs, structured outputs, bounded concurrency, retries, fallback \\[1pt]
+    \textbf{Python \& Integration:} Python, FastAPI, Django, asyncio, REST, GraphQL, PostgreSQL, Redis, n8n, background workers \\[1pt]
+    \textbf{Interfaces \& Security:} React, Next.js, TypeScript, OAuth 2.0, JWT, rate limiting, TLS, secrets, access controls \\[1pt]
+    \textbf{Delivery \& Quality:} Git, Docker, GitHub Actions, CI/CD, pytest, Prometheus, Grafana, Sentry, Claude, Codex
+}
+\def\ResumeExperienceItems{%
+    \item Led technical discovery with operational stakeholders, mapped ambiguous processes, challenged assumptions, and translated desired outcomes into architecture and delivery plans for systems supporting \textbf{15+ schools}.
+    \item Owned Python and AI services end to end, from data modelling and API design through integration, containerized deployment, rollout, monitoring, troubleshooting, and iterative production improvement.
+    \item Delivered production AI evaluation for a \textbf{5,000-student program} using OpenRouter, Vertex AI, Gemini, and Google Cloud APIs; processed \textbf{1,000 answer sheets within two hours}.
+    \item Applied structured LLM patterns including bounded concurrency, schema-oriented response validation, retry/backoff, provider fallback, checkpoints, and operational exception handling.
+    \item Built an \textbf{11-stage} AI workflow across intake, OCR/OMR, barcode identification, image processing, model evaluation, validation, recovery, and automated output generation.
+    \item Designed long-running job-status interfaces and visible exception paths so operational users could monitor processing, review failures, and take corrective action.
+    \item Integrated Microsoft 365, OAuth-protected services, messaging, courier, storage, and AI-provider APIs; maintained Python and n8n automation supporting \textbf{50+ daily shipments} and saving approximately \textbf{10 staff-hours daily}.
+    \item Built authenticated, rate-limited REST and GraphQL services and reusable connectors; co-developed a Python package adopted across \textbf{10+ repositories by 6+ teams}.
+    \item Designed asynchronous processing with PostgreSQL queues and Redis Pub/Sub, including idempotency, retries, dead-letter handling, and load-based worker scaling for more than \textbf{2,000 daily files}.
+    \item Operated Dockerized services across \textbf{5+ Linux servers}; deployed Prometheus/Grafana, used Sentry and structured logging, and resolved cross-layer production incidents.
+}
+\def\ResumeProjects{%
+    \projectheading{Production AI Evaluation Platform}{Employer Project}
+    \begin{itemize}
+        \item Converted a multi-step document process into a monitored AI workflow with structured outputs, fallback, recovery, visible exceptions, and automated report delivery.
+        \item Supported \textbf{200--300 GB of weekly ingestion}, reduced input size by approximately \textbf{60\%}, and balanced throughput and reliability through distributed workers.
+    \end{itemize}
+    \projectheading{Enterprise Logistics and Workflow Automation}{Employer Project}
+    \begin{itemize}
+        \item Connected courier, messaging, Microsoft 365, CRM/ERP, storage, and document systems through authenticated Python APIs and n8n with retries, failure handling, and operational status visibility.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Market Intelligence Platform -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Independently delivered FastAPI, PostgreSQL, React/TypeScript, authenticated REST/GraphQL access, scheduled ingestion workers, Docker Compose, monitoring, and production maintenance.
+    \end{itemize}
+}
+\input{resume_common.tex}

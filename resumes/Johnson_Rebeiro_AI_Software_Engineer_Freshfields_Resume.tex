@@ -1,0 +1,39 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{AI Software Engineer | Python \& Document Intelligence}
+\def\ResumeProfessionalSummary{AI Software Engineer with nearly four years of full-time experience building production Python services, LLM-integrated applications, and high-volume document-processing workflows. Delivers Django and FastAPI systems using PostgreSQL, Redis, Vertex AI, Gemini, and OpenRouter, with hands-on ownership of structured outputs, retries, fallback, security, Docker delivery, CI/CD, observability, and cross-functional implementation.}
+\def\ResumeSkills{%
+    \textbf{Python \& Services:} Python, Django, Django REST Framework, FastAPI, REST, GraphQL, asyncio, background jobs \\[1pt]
+    \textbf{AI \& Documents:} Vertex AI, Gemini, OpenRouter, LLM APIs, structured outputs, OCR/OMR, OpenCV, document generation \\[1pt]
+    \textbf{Data \& Security:} PostgreSQL, advanced SQL, schema design, migrations, Redis, OAuth 2.0, JWT, rate limiting \\[1pt]
+    \textbf{Development \& DevOps:} Git, Docker, GitHub Actions, CI/CD, pytest, Linux, Prometheus, Grafana, Sentry
+}
+\def\ResumeExperienceItems{%
+    \item Delivered production LLM evaluation for a \textbf{5,000-student program} using OpenRouter, Vertex AI, Gemini, and Google Cloud APIs; processed \textbf{1,000 answer sheets within two hours}.
+    \item Implemented bounded concurrency, structured response validation, retry/backoff, provider fallback, and operational exception handling for reliable AI-integrated services.
+    \item Built and supported an \textbf{11-stage} document workflow combining ingestion, OCR/OMR, barcode identification, image processing, model evaluation, validation, recovery, and automated output generation.
+    \item Owned Django, Django REST Framework, and FastAPI services from requirements, relational modelling, schema changes, and secure API design through testing, deployment, monitoring, and production support.
+    \item Built authenticated and rate-limited REST and GraphQL services using OAuth 2.0, JWT, and session controls; integrated Microsoft 365, messaging, storage, and AI-provider APIs.
+    \item Designed asynchronous and background processing with PostgreSQL queues and Redis Pub/Sub, including checkpoints, idempotency, retries, dead-letter handling, and load-based worker scaling.
+    \item Improved critical API response times by \textbf{50\%} through PostgreSQL query rewrites, targeted indexes, execution-plan analysis, connection pooling, and Redis caching.
+    \item Automated configurable report and remedial-workbook generation for approximately \textbf{2,000 students daily}, improving PDF generation speed by \textbf{10x} with automated delivery.
+    \item Operated Dockerized applications across \textbf{5+ Linux servers} using GitHub Actions CI/CD, Prometheus, Grafana, and Sentry; troubleshot API, worker, database, storage, and AI integration failures.
+    \item Gathered requirements from operational stakeholders and coordinated implementation across a six-developer frontend, backend, and database team supporting \textbf{15+ schools}.
+}
+\def\ResumeProjects{%
+    \projectheading{Production AI Document Evaluation}{Employer Project}
+    \begin{itemize}
+        \item Integrated OCR/OMR, OpenCV image processing, barcode identification, LLM evaluation, structured validation, fallback, recovery, source-file handling, and report generation into a monitored workflow.
+        \item Supported \textbf{500--2,000 uploaded documents daily}, with peaks above \textbf{2,000} and \textbf{200--300 GB of weekly ingestion}; reduced input file size by approximately \textbf{60\%}.
+    \end{itemize}
+    \projectheading{Reusable Python Integration Package}{Employer Project}
+    \begin{itemize}
+        \item Co-developed a Python package adopted across \textbf{10+ repositories by 6+ teams}, standardizing database pooling, file operations, and multi-provider service integrations.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Secure Data Application -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Delivered FastAPI services, a normalized PostgreSQL schema, authenticated REST/GraphQL access, scheduled ingestion workers, Docker Compose deployment, and production monitoring.
+    \end{itemize}
+}
+\input{resume_common.tex}

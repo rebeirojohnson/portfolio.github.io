@@ -1,0 +1,39 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Backend \& Cloud Platform Engineer}
+\def\ResumeProfessionalSummary{Backend and Cloud Platform Engineer with nearly four years of full-time experience building and operating Python APIs, distributed processing services, and high-volume imagery and document workflows. Owns systems from architecture and testing through Docker delivery, CI/CD, observability, performance tuning, and incident response across AWS, Google Cloud, and self-hosted infrastructure.}
+\def\ResumeSkills{%
+    \textbf{Backend \& APIs:} Python, FastAPI, Django, Django REST Framework, REST, GraphQL, asyncio, background workers \\[1pt]
+    \textbf{Cloud \& Containers:} AWS EC2, AWS S3, Google Cloud, Linux, Docker, Docker Compose, Nginx, shell scripting \\[1pt]
+    \textbf{Data \& Distributed Systems:} PostgreSQL, Redis, Hasura, queues, caching, replication, autoscaling, rate limiting \\[1pt]
+    \textbf{Delivery \& Operations:} Git, GitHub Actions, CI/CD, pytest, Prometheus, Grafana, Sentry, alerting, incident response
+}
+\def\ResumeExperienceItems{%
+    \item Owned Django, Django REST Framework, and FastAPI services for \textbf{15+ schools}, spanning architecture, secure API design, testing, CI/CD, deployment, monitoring, optimization, and production support.
+    \item Built and operated an \textbf{11-stage} distributed imagery and document-processing workflow with OCR/OMR, barcode identification, validation, checkpoints, retries, idempotency, recovery, and dead-letter handling.
+    \item Supported \textbf{500--2,000 uploaded documents daily}, with peaks above \textbf{2,000} and \textbf{200--300 GB of weekly ingestion}, across distributed workers and multi-provider object storage.
+    \item Operated containerized APIs, workers, databases, and storage services across \textbf{5+ Linux servers}, including AWS EC2, using Docker, GitHub Actions, Nginx, TLS, DNS, SSH/firewalls, and environment secrets.
+    \item Supported \textbf{2--3 production deployments daily} in under \textbf{15 minutes}; deployed Prometheus and Grafana across production servers, used Sentry and alerts, and handled after-hours incident escalation.
+    \item Implemented load-based worker scaling using PostgreSQL-backed queues and Redis Pub/Sub, improving processing capacity while preserving recoverability through checkpoints and failed-job handling.
+    \item Improved critical API response times by \textbf{50\%} through PostgreSQL query rewrites, targeted indexes, execution-plan analysis, connection pooling, and Redis caching.
+    \item Maintained PostgreSQL read replication below \textbf{one minute of lag}, daily backups, restoration procedures, and native MinIO replication for resilient data operations.
+    \item Co-developed a reusable Python package adopted across \textbf{10+ repositories by 6+ teams}, standardizing database pooling, file operations, and multi-provider object-storage access.
+    \item Translated operational requirements into technical designs and coordinated delivery across a six-developer frontend, backend, and database team.
+}
+\def\ResumeProjects{%
+    \projectheading{High-Volume Image Processing Platform}{Employer Project}
+    \begin{itemize}
+        \item Integrated OCR/OMR, OpenCV-based image processing, barcode identification, compression, and AI evaluation into a monitored, recoverable workflow; reduced file size by approximately \textbf{60\%}.
+        \item Processed \textbf{1,000 answer sheets within two hours} for a 5,000-student program using bounded concurrency, structured validation, retry/backoff, and provider fallback.
+    \end{itemize}
+    \projectheading{Zero-Downtime PostgreSQL Migration}{Employer Project}
+    \begin{itemize}
+        \item Migrated \textbf{150 GB of production data} to new infrastructure over one week with \textbf{no service downtime}, preserving availability through replication and a controlled cutover.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Containerized Data Platform -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Designed FastAPI services and scheduled ingestion workers using async PostgreSQL access, authentication, resumable synchronization, Docker Compose, and Prometheus/Grafana monitoring.
+    \end{itemize}
+}
+\input{resume_common.tex}

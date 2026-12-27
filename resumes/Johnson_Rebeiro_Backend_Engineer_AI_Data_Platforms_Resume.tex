@@ -1,0 +1,39 @@
+% !TeX program = xelatex
+\def\ResumePhone{+971 54 385 7954}
+\def\ResumeLocation{Dubai, UAE}
+\def\ResumeTargetTitle{Backend Engineer | Python, AI Data Platforms \& Cloud}
+\def\ResumeProfessionalSummary{Backend Engineer with nearly four years of full-time experience building and operating cloud-native Python services, REST and GraphQL APIs, distributed processing workflows, and high-volume AI data pipelines. Develops Django and FastAPI applications using PostgreSQL and Redis, with end-to-end ownership spanning architecture, testing, Docker deployment, CI/CD, monitoring, performance optimization, and production support. Based in Dubai and immediately available.}
+\def\ResumeSkills{%
+    \textbf{Backend \& APIs:} Python, FastAPI, Django, Django REST Framework, asyncio, REST, GraphQL, background workers \\[1pt]
+    \textbf{AI Data \& Storage:} PostgreSQL, Redis, Hasura, OCR/OMR, OpenCV, Vertex AI, Gemini, AWS S3, Google Cloud Storage \\[1pt]
+    \textbf{Cloud-Native Delivery:} AWS EC2, GCP, Linux, Docker, Docker Compose, GitHub Actions, Nginx, shell scripting \\[1pt]
+    \textbf{Systems \& Reliability:} TLS, DNS, SSH, firewalls, pytest, Prometheus, Grafana, Sentry, retries, idempotency
+}
+\def\ResumeExperienceItems{%
+    \item Owned Django, Django REST Framework, and FastAPI services for \textbf{15+ schools} from relational schema and secure API design through testing, CI/CD, deployment, monitoring, performance optimization, and production support.
+    \item Built an \textbf{11-stage} AI data pipeline spanning document ingestion, OCR/OMR, barcode identification, image processing, model evaluation, validation, recovery, and automated output generation.
+    \item Supported peak daily intake above \textbf{2,000 files} and \textbf{200--300 GB of weekly ingestion} across distributed processing workers and AWS S3, Google Cloud Storage, MinIO, and Hetzner Object Storage.
+    \item Implemented load-based autoscaling for background workers using PostgreSQL-backed work queues and Redis Pub/Sub, with checkpoints, idempotency, retries, recovery, and dead-letter handling.
+    \item Operated containerized backend and data-processing services across \textbf{5+ Linux servers}, including AWS EC2, using Docker, GitHub Actions, Nginx, TLS, DNS, SSH/firewalls, and environment secrets.
+    \item Improved critical API response times by \textbf{50\%} through PostgreSQL query rewrites, targeted indexes, execution-plan analysis, connection pooling, and Redis caching.
+    \item Co-developed a reusable Python package adopted across \textbf{10+ repositories by 6+ teams}, standardizing database pooling, file operations, and multi-provider object-storage access.
+    \item Integrated Microsoft 365, messaging, courier, cloud-storage, and AI-provider APIs with authentication, validation, retries, structured error handling, and operational logging.
+    \item Maintained PostgreSQL read replication below \textbf{one minute of lag}, a separate Hasura read service, and Prometheus/Grafana/Sentry visibility; diagnosed failures across APIs, workers, databases, storage, networks, and AI integrations.
+    \item Translated operational requirements into technical designs and coordinated delivery across a six-developer frontend, backend, and database team.
+}
+\def\ResumeProjects{%
+    \projectheading{AI Data Processing Platform}{Employer Project}
+    \begin{itemize}
+        \item Integrated OCR/OMR, barcode identification, compression, and AI evaluation into a monitored, recoverable pipeline; processed \textbf{1,000 answer sheets within two hours} for a 5,000-student program.
+        \item Reduced input file size by approximately \textbf{60\%} before model processing and implemented bounded concurrency, structured validation, retry/backoff, and provider fallback.
+    \end{itemize}
+    \projectheading{Multi-Provider Data Storage Platform}{Employer Project}
+    \begin{itemize}
+        \item Designed resilient storage and synchronization workflows with source-of-truth rules, reconciliation, path normalization, recoverable processing, and stale-file handling.
+    \end{itemize}
+    \projectheading{\href{https://greedandfear.in/}{Containerized Data Platform -- greedandfear.in}}{Independent Project}
+    \begin{itemize}
+        \item Designed FastAPI services and scheduled ingestion workers using async PostgreSQL access, JWT/session authentication, resumable synchronization, Docker Compose, and production monitoring.
+    \end{itemize}
+}
+\input{resume_common.tex}

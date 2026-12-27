@@ -1,39 +1,38 @@
 % !TeX program = xelatex
 \def\ResumePhone{+971 54 385 7954}
 \def\ResumeLocation{Dubai, UAE}
-\def\ResumeTargetTitle{Backend Platform Engineer | Python, FastAPI \& AWS}
-\def\ResumeProfessionalSummary{Backend Platform Engineer with nearly four years of full-time experience building and operating production Python APIs and distributed processing systems. Develops FastAPI and Django applications with PostgreSQL, Redis, and asyncio, owning services from schema design and testing through Docker deployment, CI/CD, monitoring, optimization, and incident resolution across AWS and Linux environments.}
+\def\ResumeTargetTitle{Software Engineer | Backend, Cloud \& Automation}
+\def\ResumeProfessionalSummary{Software Engineer with nearly four years of full-time experience designing, developing, testing, deploying, and supporting production backend systems. Builds object-oriented Python applications and secure Django/FastAPI APIs using PostgreSQL, Redis, Docker, and AWS/GCP. Experienced in translating business requirements into technical solutions, automated testing, CI/CD, production monitoring, incident resolution, and cross-functional software delivery.}
 \def\ResumeSkills{%
-    \textbf{Backend \& APIs:} Python, FastAPI, Django, Django REST Framework, asyncio, REST, GraphQL, background workers \\[1pt]
-    \textbf{Data \& Distributed Systems:} PostgreSQL, advanced SQL, indexing, transactions, connection pooling, Redis, Pub/Sub, idempotency, retries \\[1pt]
-    \textbf{AWS \& Delivery:} AWS EC2, AWS S3, Linux, Docker, Docker Compose, GitHub Actions, Nginx, TLS, secrets management \\[1pt]
-    \textbf{Quality, Security \& Observability:} pytest, Git, OAuth 2.0, JWT, rate limiting, Prometheus, Grafana, Sentry, incident response
+    \textbf{Programming \& Backend:} Python, object-oriented design, FastAPI, Django, Django REST Framework, REST, GraphQL \\[1pt]
+    \textbf{Data \& Systems:} PostgreSQL, advanced SQL, schema design, indexing, transactions, Redis, asynchronous processing \\[1pt]
+    \textbf{Cloud \& Delivery:} AWS EC2, AWS S3, GCP, Linux, Docker, Docker Compose, GitHub Actions, Nginx, TLS \\[1pt]
+    \textbf{Quality \& Reliability:} pytest, automated testing, CI/CD, Git, OAuth 2.0, JWT, Prometheus, Grafana, Sentry, incident response
 }
 \def\ResumeExperienceItems{%
-    \item Planned platform architecture for \textbf{15+ schools} and owned Django, Django REST Framework, and FastAPI services from relational schema and API design through testing, deployment, monitoring, and incident resolution.
+    \item Owned Django, Django REST Framework, and FastAPI services for \textbf{15+ schools} from relational schema and secure API design through pytest-based automated testing, CI/CD, deployment, monitoring, and production support.
+    \item Translated business requirements into technical specifications and coordinated a six-developer team, aligning API contracts and React/Next.js interfaces with product workflows.
     \item Improved critical API response times by \textbf{50\%} through direct PostgreSQL query rewrites, targeted indexes, execution-plan analysis, connection pooling, and Redis caching.
     \item Operated containerized backend applications across \textbf{5+ Linux servers}, including AWS EC2, using Docker, GitHub Actions, Nginx, TLS, DNS, and environment secrets; supported \textbf{2--3 production deployments daily} in under \textbf{15 minutes}.
-    \item Integrated Microsoft 365, messaging, courier, cloud-storage, and AI provider APIs with authentication, validation, retries, structured error handling, and operational logging.
-    \item Co-developed a company-private Python package used across \textbf{10+ internal repositories by 6+ teams} for database pooling, file handling, and unified AWS S3, MinIO, and Hetzner Object Storage access.
-    \item Planned multi-provider file storage for peak daily intake above \textbf{2,000 student answer-sheet files} and \textbf{200--300 GB of weekly ingestion} across AWS S3, MinIO, Google Cloud Storage, and Hetzner Object Storage.
+    \item Integrated Microsoft 365, messaging, courier, cloud-storage, and AI provider APIs with authentication, validation, retries, structured error handling, automated tests, and operational logging.
+    \item Co-developed and documented a private Python package used across \textbf{10+ repositories by 6+ teams}, sharing reusable patterns for database pooling, file handling, and multi-provider object storage.
     \item Implemented OCR and OMR engines within an \textbf{11-stage} asynchronous processing pipeline with validation, checkpoints, retries, idempotency, recovery, and image compression that reduced file size by approximately \textbf{60\%}.
-    \item Automated report and remedial-workbook generation for approximately \textbf{2,000 students daily} using configurable LaTeX templates, server-side MiKTeX, and automated delivery.
-    \item Maintained PostgreSQL read replication below \textbf{one minute of lag}, a separate Hasura read service, and production monitoring with Prometheus, Grafana, and Sentry; troubleshot APIs, workers, databases, Redis, and storage.
+    \item Maintained PostgreSQL read replication below \textbf{one minute of lag} and monitored service health with Prometheus, Grafana, and Sentry; reported status and resolved incidents across APIs, workers, databases, Redis, and storage.
 }
 \def\ResumeProjects{%
-    \projectheading{Zero-Downtime Database Migration}{Employer Project}
+    \projectheading{\href{https://greedandfear.in/}{Greed \& Fear Market Intelligence Platform -- greedandfear.in}}{Independent Project}
     \begin{itemize}
-        \item Completed a one-week migration of \textbf{150 GB of production PostgreSQL data} to new infrastructure with \textbf{no service downtime}, preserving availability throughout the cutover.
+        \item Designed FastAPI services with async SQLAlchemy/asyncpg, a normalized PostgreSQL schema, JWT/session authentication, and an authenticated Hasura/GraphQL proxy.
+        \item Implemented scheduled, idempotent market-data workers with resumable synchronization and containerized API delivery; owns testing, deployment, monitoring, and production maintenance.
     \end{itemize}
     \projectheading{Lapis Document Processing Platform}{Employer Project}
     \begin{itemize}
         \item Implemented load-based autoscaling for background workers using PostgreSQL-backed work queues and Redis Pub/Sub for coordination, with checkpoints and dead-letter handling for recoverable processing.
         \item Processed \textbf{1,000 answer sheets within two hours} for a 5,000-student program using bounded concurrency, structured validation, retry/backoff, and provider fallback.
     \end{itemize}
-    \projectheading{\href{https://greedandfear.in/}{Greed \& Fear Market Intelligence Platform -- greedandfear.in}}{Independent Project}
+    \projectheading{Zero-Downtime Database Migration}{Employer Project}
     \begin{itemize}
-        \item Designed FastAPI services with async SQLAlchemy/asyncpg, a normalized PostgreSQL schema, JWT/session authentication, and an authenticated Hasura/GraphQL proxy.
-        \item Implemented scheduled, idempotent market-data workers with resumable synchronization and containerized API delivery.
+        \item Completed a one-week migration of \textbf{150 GB of production PostgreSQL data} to new infrastructure with \textbf{no service downtime}, preserving availability throughout the cutover.
     \end{itemize}
 }
 \input{resume_common.tex}
